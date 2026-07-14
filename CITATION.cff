@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or its derived outputs, please cite the manuscript and the original USGS sources."
+title: "Uncertainty-Aware Machine Learning for Mineral Prospectivity Mapping"
+authors:
+  - family-names: Opoku
+    given-names: Jeffery
+  - family-names: Banahene
+    given-names: David
+date-released: 2026-07-13
+license: MIT

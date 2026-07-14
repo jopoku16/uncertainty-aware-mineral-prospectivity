@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/raw/
+data/processed/*
+!data/processed/western_us_gold_transfer_grid_geology_magnetic.csv
+!data/processed/western_us_gold_transfer_grid_full_geology_fault_gravity.csv
+*.log
+*.zip

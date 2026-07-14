@@ -1,0 +1,9 @@
+feature_set,test_state,train_states,test_cells,test_positive_cells,auc,top10_known_positive_rate,test_overall_known_positive_rate,top10_enrichment,top10_known_positive_count
+geology_plus_magnetic_baseline,Nevada,"Arizona, California, Utah",725,224,0.7858390362132877,0.6805555555555556,0.30896551724137933,2.2026909722222223,49
+geology_plus_magnetic_baseline,Arizona,"Nevada, California, Utah",600,92,0.8698861691201644,0.6833333333333333,0.15333333333333332,4.4565217391304355,41
+geology_plus_magnetic_baseline,California,"Nevada, Arizona, Utah",1677,143,0.8470154356725412,0.5595238095238095,0.08527131782945736,6.561688311688312,94
+geology_plus_magnetic_baseline,Utah,"Nevada, Arizona, California",441,27,0.9246734657362676,0.4318181818181818,0.061224489795918366,7.053030303030304,19
+full_mapped_geology_fault_gravity_magnetic,Nevada,"Arizona, California, Utah",725,224,0.7918359709153122,0.7638888888888888,0.30896551724137933,2.4724082341269837,55
+full_mapped_geology_fault_gravity_magnetic,Arizona,"Nevada, California, Utah",600,92,0.890919205751455,0.7333333333333333,0.15333333333333332,4.782608695652174,44
+full_mapped_geology_fault_gravity_magnetic,California,"Nevada, Arizona, Utah",1677,143,0.7933051303325097,0.4226190476190476,0.08527131782945736,4.9561688311688314,71
+full_mapped_geology_fault_gravity_magnetic,Utah,"Nevada, Arizona, California",441,27,0.9234210055466094,0.45454545454545453,0.061224489795918366,7.424242424242424,20
