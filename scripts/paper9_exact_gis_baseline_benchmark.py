@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 import numpy as np
 
 
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
 RAW = PROJECT / "data" / "raw"
 PROCESSED = PROJECT / "data" / "processed"
 RESULTS = PROJECT / "results"
@@ -610,6 +610,7 @@ def woe_scores(x_train, y_train, x_test, bins=8):
 def baseline_scores(x, y, train_idx, test_idx, method, seed):
     from sklearn.ensemble import RandomForestClassifier
     from sklearn.linear_model import LogisticRegression
+    from sklearn.preprocessing import SplineTransformer
     from xgboost import XGBClassifier
     rng = np.random.default_rng(seed)
     pos = train_idx[y[train_idx] == 1]
@@ -621,6 +622,16 @@ def baseline_scores(x, y, train_idx, test_idx, method, seed):
     if method == "weights_of_evidence":
         raw = woe_scores(x_train, y_train, x_test)
         return 1 / (1 + np.exp(-np.clip(raw, -35, 35)))
+    if method == "maxent_style":
+        # A transparent MaxEnt-style presence-background model: regularized
+        # logistic regression on smooth feature classes.  This is not the
+        # proprietary Java MaxEnt implementation.
+        transformer = SplineTransformer(n_knots=4, degree=2, include_bias=False)
+        x_train = transformer.fit_transform(x_train)
+        x_test = transformer.transform(x_test)
+        model = LogisticRegression(C=0.2, max_iter=2500, random_state=seed)
+        model.fit(x_train, y_train)
+        return model.predict_proba(x_test)[:, 1]
     if method == "logistic_regression":
         model = LogisticRegression(C=0.5, max_iter=2500, random_state=seed)
     elif method == "random_forest":
@@ -650,7 +661,7 @@ def bootstrap_metric_ci(labels, scores, metric, seed=2026, repeats=300):
 def run_established_baselines(rows, x):
     """Leave-one-state-out comparison with transparent and standard ML prospectivity baselines."""
     y = np.array([int(r["known_gold_positive"]) for r in rows])
-    methods = ["weights_of_evidence", "logistic_regression", "random_forest", "xgboost"]
+    methods = ["weights_of_evidence", "maxent_style", "logistic_regression", "random_forest", "xgboost"]
     results = []
     for test_state in STATES:
         train_idx = np.array([i for i, r in enumerate(rows) if r["state"] != test_state])
@@ -696,16 +707,22 @@ def draw_chart(summary, out):
 
 def draw_baseline_chart(rows, out):
     import matplotlib.pyplot as plt
-    methods = ["weights_of_evidence", "logistic_regression", "random_forest", "xgboost"]
-    labels = {"weights_of_evidence": "Weights of evidence", "logistic_regression": "Logistic regression", "random_forest": "Random forest", "xgboost": "XGBoost"}
+    methods = ["weights_of_evidence", "maxent_style", "logistic_regression", "random_forest", "xgboost"]
+    labels = {
+        "weights_of_evidence": "Weights of evidence",
+        "maxent_style": "MaxEnt-style",
+        "logistic_regression": "Logistic regression",
+        "random_forest": "Random forest",
+        "xgboost": "XGBoost",
+    }
     fig, axes = plt.subplots(1, 2, figsize=(12, 4.8))
     x = np.arange(len(STATES))
-    width = 0.19
+    width = 0.16
     for j, method in enumerate(methods):
         vals = [next(r for r in rows if r["test_state"] == state and r["method"] == method)["auc"] for state in STATES]
-        axes[0].bar(x + (j - 1.5) * width, vals, width, label=labels[method])
+        axes[0].bar(x + (j - (len(methods) - 1) / 2) * width, vals, width, label=labels[method])
         enrich = [next(r for r in rows if r["test_state"] == state and r["method"] == method)["top10_enrichment"] for state in STATES]
-        axes[1].bar(x + (j - 1.5) * width, enrich, width, label=labels[method])
+        axes[1].bar(x + (j - (len(methods) - 1) / 2) * width, enrich, width, label=labels[method])
     for ax, title in zip(axes, ["AUC", "Top-10% enrichment"]):
         ax.set_xticks(x, STATES)
         ax.set_title(title)
@@ -785,7 +802,7 @@ This benchmark adds three hard public geoscience layers:
 - SGMC mapped lithology polygon containment, using exact point-in-ring checks.
 - SGMC mapped fault traces, density, and reproducible trace-crossing proxies.
 - USGS gravity anomaly grid features.
-- Standard prospectivity baselines: weights of evidence, logistic regression, random forest, and XGBoost.
+- Standard prospectivity baselines: weights of evidence, a transparent MaxEnt-style feature-class model, logistic regression, random forest, and XGBoost.
 
 It is a public-data stress test. Exact polygon containment is now used. A company should still replace the simplified regional fault-intersection proxy with a local structural interpretation and field validation workflow.
 

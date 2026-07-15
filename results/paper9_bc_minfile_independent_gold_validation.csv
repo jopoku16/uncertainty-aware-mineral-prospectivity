@@ -1,0 +1,3 @@
+method,train_labels,test_labels,test_cells,test_positive_cells,auc,auc_ci_95_low,auc_ci_95_high,top10_cells,top10_gold_positive_cells,top10_enrichment
+NGETF multi-scale PU logistic,MRDS western US gold occurrences,BC Geological Survey MINFILE gold commodity records,1300,281,0.9583465752132961,0.9490155186676761,0.9672742542132038,130,118,4.199288256227758
+MaxEnt-style presence-background logistic,MRDS western US gold occurrences,BC Geological Survey MINFILE gold commodity records,1300,281,0.9603861157578953,0.9505032847602738,0.9703137052764502,130,122,4.341637010676157

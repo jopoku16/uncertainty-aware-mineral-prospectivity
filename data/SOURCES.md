@@ -7,5 +7,6 @@ Source data are public but are not copied into this repository. Download the ori
 - USGS magnetic anomaly data: https://mrdata.usgs.gov/magnetic/
 - USGS gravity data: https://mrdata.usgs.gov/gravity/
 - USGS USMIN Nevada mine and prospect feature inventory: https://mrdata.usgs.gov/usmin/
+- British Columbia Geological Survey MINFILE point layer: https://delivery.maps.gov.bc.ca/arcgis/rest/services/whse/bcgw_pub_whse_mineral_tenure/MapServer/61
 
-The experiments use derived grid-level features. Exact versions, download dates, geographic extents, and processing choices must be recorded with every reproduction run. USMIN is used only in the separate external corroboration audit; it is not an NGETF training feature.
+The experiments use derived grid-level features. Exact versions, download dates, geographic extents, and processing choices must be recorded with every reproduction run. USMIN is used only in the separate external corroboration audit; it is not an NGETF training feature. In the BC MINFILE audit, Au-labelled records define evaluation labels and are excluded from all predictor context; buffered audits also exclude nearby non-gold context.
