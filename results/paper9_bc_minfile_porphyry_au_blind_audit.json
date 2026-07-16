@@ -1,0 +1,54 @@
+{
+  "protocol": "Blind western-U.S. MRDS porphyry-Au to independent BC MINFILE porphyry-Au transfer",
+  "source_label": "MRDS gold commodity plus explicit porphyry descriptor in western U.S.",
+  "test_label": "BC Geological Survey MINFILE gold commodity plus formal deposit type L02, L03, or L04",
+  "minfile_service": "https://delivery.maps.gov.bc.ca/arcgis/rest/services/whse/bcgw_pub_whse_mineral_tenure/MapServer/61/query",
+  "minfile_features_downloaded": 10000,
+  "bc_features_in_bbox": 9947,
+  "bc_typed_porphyry_au_records": 396,
+  "western_mrds_porphyry_au_records": 269,
+  "source_grid_cells": 768,
+  "source_positive_cells": 59,
+  "bc_grid_cells": 1300,
+  "bc_positive_cells": 88,
+  "positive_radius_km": 20.0,
+  "context_groups": [
+    "distance_to_all_nongold_km",
+    "distance_to_copper_km",
+    "distance_to_silver_km",
+    "distance_to_lead_zinc_km",
+    "distance_to_moly_tungsten_km",
+    "distance_to_uranium_km",
+    "distance_to_nickel_cobalt_km",
+    "distance_to_tin_km"
+  ],
+  "predictor_exclusions": "All Au records are excluded from source and BC context. BC test labels are not used in fitting.",
+  "results": [
+    {
+      "method": "single_scale_context_baseline",
+      "test_cells": 1300,
+      "test_positive_cells": 88,
+      "auc": 0.9264,
+      "auc_ci_low": 0.9072,
+      "auc_ci_high": 0.9416,
+      "top10_cells": 130,
+      "top10_positive_cells": 52,
+      "top10_enrichment": 5.909,
+      "top10_enrichment_ci_low": 4.773,
+      "top10_enrichment_ci_high": 6.705
+    },
+    {
+      "method": "ngetf_multiscale_pu",
+      "test_cells": 1300,
+      "test_positive_cells": 88,
+      "auc": 0.9217,
+      "auc_ci_low": 0.9024,
+      "auc_ci_high": 0.9393,
+      "top10_cells": 130,
+      "top10_positive_cells": 51,
+      "top10_enrichment": 5.795,
+      "top10_enrichment_ci_low": 4.997,
+      "top10_enrichment_ci_high": 6.707
+    }
+  ]
+}

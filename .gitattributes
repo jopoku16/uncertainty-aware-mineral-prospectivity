@@ -1,0 +1,2 @@
+# Keep generated figures byte-for-byte intact across platforms.
+*.pdf binary
