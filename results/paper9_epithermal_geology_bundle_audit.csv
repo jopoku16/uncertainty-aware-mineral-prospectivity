@@ -1,0 +1,3 @@
+model,spatial_auc,auc_ci_low,auc_ci_high,top10_enrichment,top10_enrichment_ci_low,top10_enrichment_ci_high,features,quadrant_fold_aucs
+ngetf_mineral_context,0.5969,0.5147,0.6769,1.259,0.315,2.832,16,0.596; 0.556; 0.435; 0.792
+ngetf_epithermal_geology_bundle,0.6978,0.6032,0.7801,2.517,1.259,4.405,49,0.685; 0.591; 0.590; 0.957

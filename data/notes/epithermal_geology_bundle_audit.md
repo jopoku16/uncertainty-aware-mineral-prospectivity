@@ -1,0 +1,3 @@
+# Nevada epithermal geology-bundle audit
+
+This audit is a reproducible public-data analysis. It defines a proxy subset from MRDS records carrying explicit epithermal descriptors, then compares a non-target mineral-context model with a geology-and-structure bundle selected for epithermal systems. The bundle uses volcanic, fault/structure, alteration, magnetic, gravity, and non-target mineral-context variables. It excludes gold-occurrence distance, target labels, and mine/prospect proximity. The results cannot replace a geologist-curated deposit-model inventory, local structural interpretation, sampling, or drilling.

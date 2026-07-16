@@ -1,0 +1,85 @@
+{
+  "scope": "MRDS-descriptor-defined epithermal Au occurrence audit, not a curated deposit-model database",
+  "source_state": "Nevada",
+  "descriptor_terms": [
+    "epithermal",
+    "comstock",
+    "hot spring",
+    "hot-spring",
+    "low-sulfid",
+    "high-sulfid",
+    "quartz-alunite"
+  ],
+  "descriptor_records": 771,
+  "grid_cells": 4392,
+  "positive_grid_cells_within_5km": 227,
+  "heldout_protocol": "four quadrant spatial holdouts; NGETF uses 20 positive-unlabeled resamples per holdout",
+  "excluded_predictors": [
+    "distance_to_nearest_gold_km",
+    "known_gold_positive",
+    "distance_to_usmin_mine_feature_km",
+    "all target gold occurrence records"
+  ],
+  "fold_details": {
+    "context_only": [
+      {
+        "fold": 1,
+        "heldout_quadrant": "north_east",
+        "test_cells": 1080,
+        "test_positive_cells": 17,
+        "auc": 0.5663770682308671
+      },
+      {
+        "fold": 2,
+        "heldout_quadrant": "north_west",
+        "test_cells": 1116,
+        "test_positive_cells": 163,
+        "auc": 0.5443771364563954
+      },
+      {
+        "fold": 3,
+        "heldout_quadrant": "south_east",
+        "test_cells": 1080,
+        "test_positive_cells": 25,
+        "auc": 0.5573838862559242
+      },
+      {
+        "fold": 4,
+        "heldout_quadrant": "south_west",
+        "test_cells": 1116,
+        "test_positive_cells": 22,
+        "auc": 0.6951969419976732
+      }
+    ],
+    "with_pathfinders": [
+      {
+        "fold": 1,
+        "heldout_quadrant": "north_east",
+        "test_cells": 1080,
+        "test_positive_cells": 17,
+        "auc": 0.6575729068673566
+      },
+      {
+        "fold": 2,
+        "heldout_quadrant": "north_west",
+        "test_cells": 1116,
+        "test_positive_cells": 163,
+        "auc": 0.576757929431759
+      },
+      {
+        "fold": 3,
+        "heldout_quadrant": "south_east",
+        "test_cells": 1080,
+        "test_positive_cells": 25,
+        "auc": 0.6138767772511848
+      },
+      {
+        "fold": 4,
+        "heldout_quadrant": "south_west",
+        "test_cells": 1116,
+        "test_positive_cells": 22,
+        "auc": 0.7632541133455211
+      }
+    ]
+  }
+}

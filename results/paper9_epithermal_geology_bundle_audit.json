@@ -1,0 +1,95 @@
+{
+  "scope": "Nevada MRDS-descriptor-defined epithermal Au occurrence audit with pre-specified public geology and structure features",
+  "descriptor_records": 771,
+  "nevada_grid_cells": 725,
+  "positive_cells_within_5km": 32,
+  "protocol": "four quadrant spatial holdouts; 20 positive-unlabeled resamples per holdout",
+  "geology_bundle": [
+    "distance_to_geo_fault_structure_km",
+    "distance_to_geo_volcanic_km",
+    "distance_to_geo_alteration_km",
+    "distance_to_sgmc_mapped_volcanic_km",
+    "distance_to_sgmc_mapped_fault_km",
+    "sgmc_contains_mapped_volcanic",
+    "sgmc_fault_density_25km",
+    "sgmc_fault_density_50km",
+    "sgmc_fault_intersection_density_25km",
+    "sgmc_fault_intersection_density_50km",
+    "usgs_magnetic_abs_nearest_nt",
+    "usgs_magnetic_mean_25km_nt",
+    "usgs_magnetic_sd_25km_nt",
+    "usgs_magnetic_range_50km_nt",
+    "usgs_gravity_abs_nearest",
+    "usgs_gravity_mean_25km",
+    "usgs_gravity_sd_25km",
+    "usgs_gravity_range_50km"
+  ],
+  "excluded_predictors": [
+    "distance_to_nearest_gold_km",
+    "known_gold_positive",
+    "USMIN proximity",
+    "target gold records"
+  ],
+  "fold_details": {
+    "mineral_context": [
+      {
+        "fold": 1,
+        "heldout_quadrant": "north_east",
+        "test_cells": 168,
+        "test_positive_cells": 5,
+        "auc": 0.596319018404908
+      },
+      {
+        "fold": 2,
+        "heldout_quadrant": "north_west",
+        "test_cells": 182,
+        "test_positive_cells": 22,
+        "auc": 0.555965909090909
+      },
+      {
+        "fold": 3,
+        "heldout_quadrant": "south_east",
+        "test_cells": 180,
+        "test_positive_cells": 2,
+        "auc": 0.4353932584269663
+      },
+      {
+        "fold": 4,
+        "heldout_quadrant": "south_west",
+        "test_cells": 195,
+        "test_positive_cells": 3,
+        "auc": 0.7916666666666666
+      }
+    ],
+    "epithermal_geology_bundle": [
+      {
+        "fold": 1,
+        "heldout_quadrant": "north_east",
+        "test_cells": 168,
+        "test_positive_cells": 5,
+        "auc": 0.6846625766871166
+      },
+      {
+        "fold": 2,
+        "heldout_quadrant": "north_west",
+        "test_cells": 182,
+        "test_positive_cells": 22,
+        "auc": 0.5909090909090909
+      },
+      {
+        "fold": 3,
+        "heldout_quadrant": "south_east",
+        "test_cells": 180,
+        "test_positive_cells": 2,
+        "auc": 0.5898876404494382
+      },
+      {
+        "fold": 4,
+        "heldout_quadrant": "south_west",
+        "test_cells": 195,
+        "test_positive_cells": 3,
+        "auc": 0.9565972222222222
+      }
+    ]
+  }
+}

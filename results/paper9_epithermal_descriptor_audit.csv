@@ -1,0 +1,4 @@
+model,spatial_auc,auc_ci_low,auc_ci_high,top10_enrichment,top10_enrichment_ci_low,top10_enrichment_ci_high,features,quadrant_fold_aucs
+nearest_non_gold_context,0.6564,0.6238,0.6896,1.675,1.234,2.16,1,not fitted
+ngetf_context_only,0.5803,0.5472,0.6112,1.278,0.926,1.719,36,0.566; 0.544; 0.557; 0.695
+ngetf_with_pathfinders,0.6352,0.601,0.6704,1.851,1.322,2.336,43,0.658; 0.577; 0.614; 0.763

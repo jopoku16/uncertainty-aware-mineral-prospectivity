@@ -1,0 +1,3 @@
+# Nevada epithermal-descriptor audit
+
+This audit selects Nevada MRDS Au records with explicit epithermal-related language in deposit, model, alteration, ore-control, structure, or host-rock fields. It is a reproducible descriptor proxy, not a geologist-curated deposit inventory. Grid cells within 5 km of the selected records are treated as positives. The predictors exclude gold-distance, gold labels, and mine/prospect proximity. Results use four spatial quadrant holdouts and positive-unlabeled resampling. A company should use this only after applying a local deposit-model screen and must not interpret it as a drilling or reserve forecast.
