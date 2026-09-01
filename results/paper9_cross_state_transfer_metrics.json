@@ -1,0 +1,64 @@
+{
+  "purpose": "Train on known western regions and test whether the NGETF engine transfers to a held-out new region.",
+  "warning": "This is not a discovery claim. It tests whether ranked prospectivity transfers across state-scale geography.",
+  "mrds_records_scanned": 304632,
+  "features": 60,
+  "states": [
+    "Nevada",
+    "Arizona",
+    "California",
+    "Utah"
+  ],
+  "summary": [
+    {
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.7818291987453664,
+      "top10_known_positive_rate": 0.7777777777777778,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.517361111111111,
+      "top10_known_positive_count": 56
+    },
+    {
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.8561922286888052,
+      "top10_known_positive_rate": 0.6666666666666666,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.3478260869565215,
+      "top10_known_positive_count": 40
+    },
+    {
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.8657196779752191,
+      "top10_known_positive_rate": 0.5714285714285714,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 6.701298701298701,
+      "top10_known_positive_count": 96
+    },
+    {
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.8913043478260869,
+      "top10_known_positive_rate": 0.29545454545454547,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 4.825757575757576,
+      "top10_known_positive_count": 13
+    }
+  ],
+  "files": {
+    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid.csv",
+    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_cross_state_transfer_summary.csv",
+    "new_region_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_cross_state_new_region_target_portfolio.csv",
+    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_cross_state_transfer_benchmark.pdf"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "purpose": "Independent province transfer test for company-style gold prospectivity forecasting across Alaska and the Northern Rockies.",
+  "method": "Build equal-step grids for the western United States, Alaska, and Idaho-Montana Northern Rockies; label known-gold cells from MRDS within 20 km; build non-gold mineral and MRDS-derived geology/geophysical context features; train bagged PU logistic models in one province; and test the other province.",
+  "warning": "This is a prospectivity ranking benchmark. It is not a proof of economic gold reserves, and the geophysical layer is a MRDS-derived indicator layer unless full magnetic/gravity grids are separately ingested.",
+  "mrds_records_scanned": 304632,
+  "source_counts": {
+    "Western_US": {
+      "gold": 38987,
+      "nongold_mineral": 17927,
+      "geology": 12633
+    },
+    "Alaska": {
+      "gold": 8393,
+      "nongold_mineral": 3085,
+      "geology": 1213
+    },
+    "Northern_Rockies": {
+      "gold": 9401,
+      "nongold_mineral": 5273,
+      "geology": 2922
+    }
+  },
+  "grid_step_degrees": 0.5,
+  "positive_radius_km": 20.0,
+  "feature_count": 90,
+  "summary": [
+    {
+      "train_province": "Western_US",
+      "test_province": "Alaska",
+      "test_cells": 2835,
+      "test_positive_cells": 595,
+      "auc": 0.9243719987995198,
+      "top5_known_positive_rate": 0.9014084507042254,
+      "top5_enrichment": 4.294946147473074,
+      "top10_known_positive_rate": 0.8415492957746479,
+      "test_overall_known_positive_rate": 0.20987654320987653,
+      "top10_enrichment": 4.00973487986744,
+      "top10_known_positive_count": 239
+    },
+    {
+      "train_province": "Alaska",
+      "test_province": "Western_US",
+      "test_cells": 768,
+      "test_positive_cells": 378,
+      "auc": 0.9506172839506173,
+      "top5_known_positive_rate": 1.0,
+      "top5_enrichment": 2.0317460317460316,
+      "top10_known_positive_rate": 1.0,
+      "test_overall_known_positive_rate": 0.4921875,
+      "top10_enrichment": 2.0317460317460316,
+      "top10_known_positive_count": 77
+    },
+    {
+      "train_province": "Western_US",
+      "test_province": "Northern_Rockies",
+      "test_cells": 378,
+      "test_positive_cells": 144,
+      "auc": 0.9519527540360874,
+      "top5_known_positive_rate": 1.0,
+      "top5_enrichment": 2.625,
+      "top10_known_positive_rate": 1.0,
+      "test_overall_known_positive_rate": 0.38095238095238093,
+      "top10_enrichment": 2.625,
+      "top10_known_positive_count": 38
+    },
+    {
+      "train_province": "Northern_Rockies",
+      "test_province": "Western_US",
+      "test_cells": 768,
+      "test_positive_cells": 378,
+      "auc": 0.9436982770316104,
+      "top5_known_positive_rate": 1.0,
+      "top5_enrichment": 2.0317460317460316,
+      "top10_known_positive_rate": 0.987012987012987,
+      "test_overall_known_positive_rate": 0.4921875,
+      "top10_enrichment": 2.005359719645434,
+      "top10_known_positive_count": 76
+    }
+  ],
+  "files": {
+    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\paper9_independent_province_wus_alaska_northern_rockies_grid.csv",
+    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_independent_province_transfer_summary.csv",
+    "alaska_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_alaska_new_province_targets.csv",
+    "northern_rockies_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_northern_rockies_new_province_targets.csv",
+    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_independent_province_transfer.pdf"
+  },
+  "full_geophysics_next_step": {
+    "magnetic_grid_source": "USGS Magnetic anomaly maps and data for North America: https://mrdata.usgs.gov/magnetic/",
+    "gravity_grid_source": "USGS gravity and magnetic geophysical data should be sampled to each grid cell as mean, standard deviation, gradient magnitude, and local anomaly percentile.",
+    "company_use": "A company can replace or augment the MRDS-derived geophysical indicators with raster-sampled magnetic/gravity features while keeping the same validation and target-ranking recipe."
+  }
+}

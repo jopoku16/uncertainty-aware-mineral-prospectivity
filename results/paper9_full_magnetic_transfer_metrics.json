@@ -1,0 +1,111 @@
+{
+  "purpose": "Sample the official USGS North American magnetic anomaly XYZ grid into the western-state transfer grid.",
+  "source": "https://mrdata.usgs.gov/magnetic/magnetic.xyz.gz",
+  "warning": "The magnetic grid covers the conterminous United States in this run; Alaska remains evaluated through the independent-province MRDS transfer test.",
+  "magnetic_points_used_in_western_bbox": 465606,
+  "base_geology_feature_count": 102,
+  "geology_plus_magnetic_feature_count": 107,
+  "summary": [
+    {
+      "feature_set": "ngetf_plus_geology",
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.784582620473339,
+      "top10_known_positive_rate": 0.75,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.427455357142857,
+      "top10_known_positive_count": 54
+    },
+    {
+      "feature_set": "ngetf_plus_geology",
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.874743238616912,
+      "top10_known_positive_rate": 0.6666666666666666,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.3478260869565215,
+      "top10_known_positive_count": 40
+    },
+    {
+      "feature_set": "ngetf_plus_geology",
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.828183550478205,
+      "top10_known_positive_rate": 0.5833333333333334,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 6.840909090909092,
+      "top10_known_positive_count": 98
+    },
+    {
+      "feature_set": "ngetf_plus_geology",
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.9184111647879764,
+      "top10_known_positive_rate": 0.4090909090909091,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 6.6818181818181825,
+      "top10_known_positive_count": 18
+    },
+    {
+      "feature_set": "ngetf_plus_geology_plus_usgs_magnetic",
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.7892072996863416,
+      "top10_known_positive_rate": 0.7638888888888888,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.4724082341269837,
+      "top10_known_positive_count": 55
+    },
+    {
+      "feature_set": "ngetf_plus_geology_plus_usgs_magnetic",
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.8714695309825402,
+      "top10_known_positive_rate": 0.6833333333333333,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.4565217391304355,
+      "top10_known_positive_count": 41
+    },
+    {
+      "feature_set": "ngetf_plus_geology_plus_usgs_magnetic",
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.8251246797531022,
+      "top10_known_positive_rate": 0.5357142857142857,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 6.282467532467533,
+      "top10_known_positive_count": 90
+    },
+    {
+      "feature_set": "ngetf_plus_geology_plus_usgs_magnetic",
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.9244050814099123,
+      "top10_known_positive_rate": 0.38636363636363635,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 6.3106060606060606,
+      "top10_known_positive_count": 17
+    }
+  ],
+  "files": {
+    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid_geology_magnetic.csv",
+    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_full_magnetic_transfer_summary.csv",
+    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_full_magnetic_transfer_benchmark.pdf"
+  }
+}

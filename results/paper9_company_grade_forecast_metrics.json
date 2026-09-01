@@ -1,0 +1,89 @@
+{
+  "purpose": "Company-grade field-priority gold prospectivity forecast",
+  "model": "NGETF-Conservative ensemble",
+  "warning": "This is decision support for exploration prioritization, not proof of gold presence.",
+  "comparison": [
+    {
+      "model": "ngetf_conservative",
+      "features": 54,
+      "full_auc": 0.7803569691901288,
+      "quadrant_auc": 0.7740463989850352,
+      "degree_block_auc": 0.7752329384468728,
+      "top5_enrichment": 2.578130186243776,
+      "top10_enrichment": 2.421657186949872,
+      "top10_positive_rate": 0.8154897494305239
+    },
+    {
+      "model": "ngetf_geochem_support",
+      "features": 75,
+      "full_auc": 0.7766295362445794,
+      "quadrant_auc": 0.7556975132110446,
+      "degree_block_auc": 0.764437100526492,
+      "top5_enrichment": 2.5241379310344825,
+      "top10_enrichment": 2.3878351591991755,
+      "top10_positive_rate": 0.8041002277904328
+    },
+    {
+      "model": "ngetf_full_company",
+      "features": 76,
+      "full_auc": 0.7822867205762237,
+      "quadrant_auc": 0.7610924147586755,
+      "degree_block_auc": 0.7697400870453891,
+      "top5_enrichment": 2.5106398672321593,
+      "top10_enrichment": 2.3878351591991755,
+      "top10_positive_rate": 0.8041002277904328
+    }
+  ],
+  "company_forecast_auc": 0.7826796805349269,
+  "company_quadrant_auc_conservative_reference": 0.7740463989850352,
+  "top5": {
+    "fraction": 0.05,
+    "cells": 220,
+    "known_positive_cells": 190,
+    "positive_rate": 0.8636363636363636,
+    "overall_positive_rate": 0.33674863387978143,
+    "enrichment": 2.564632122441453,
+    "recall": 0.12846517917511832
+  },
+  "top10": {
+    "fraction": 0.1,
+    "cells": 439,
+    "known_positive_cells": 358,
+    "positive_rate": 0.8154897494305239,
+    "overall_positive_rate": 0.33674863387978143,
+    "enrichment": 2.421657186949872,
+    "recall": 0.2420554428668019
+  },
+  "top20": {
+    "fraction": 0.2,
+    "cells": 878,
+    "known_positive_cells": 628,
+    "positive_rate": 0.715261958997722,
+    "overall_positive_rate": 0.33674863387978143,
+    "enrichment": 2.1240233427437425,
+    "recall": 0.42461122379986477
+  },
+  "thresholds": {
+    "p90": 0.6245147536076681,
+    "p25": 0.4460378110672618,
+    "u75": 0.025664649694770017,
+    "u95": 0.04357515428299111
+  },
+  "field_action_counts": {
+    "drill_ready_review": 352,
+    "geologist_review": 3255,
+    "low_priority": 697,
+    "sample_next": 88
+  },
+  "field_action_known_positive_rates": {
+    "drill_ready_review": 0.84375,
+    "geologist_review": 0.3216589861751152,
+    "low_priority": 0.10473457675753228,
+    "sample_next": 0.7045454545454546
+  },
+  "files": {
+    "forecast": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_company_grade_gold_forecast.csv",
+    "top100_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_top100_field_targets.csv",
+    "comparison": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_company_model_comparison.csv"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "audit": {
+    "full_mrds_rows_scanned": 304632,
+    "gold_related_critical_records_excluded": 5091,
+    "usmin_points": 121193,
+    "non_gold_critical_points_total": 5480,
+    "non_gold_critical_groups": {
+      "copper": 2232,
+      "lithium": 518,
+      "nickel": 97,
+      "cobalt": 2870,
+      "rare_earth": 503,
+      "graphite": 19,
+      "uranium": 821,
+      "manganese": 507
+    }
+  },
+  "best_nonleaky_model": "non_gold_critical_only",
+  "best_selection_metric": "coarse_region_auc_if_available",
+  "ablation_summary": [
+    {
+      "model": "geochemistry_only",
+      "features": 21,
+      "full_auc": 0.6459361139486395,
+      "fine_spatial_auc": 0.6074819761824021,
+      "coarse_region_auc": 0.5409886482618427,
+      "top10_enrichment": 1.7113946041852448
+    },
+    {
+      "model": "usmin_only",
+      "features": 1,
+      "full_auc": 0.6308444089782415,
+      "fine_spatial_auc": 0.6300677734071718,
+      "coarse_region_auc": 0.5912206756822311,
+      "top10_enrichment": 1.914326770689424
+    },
+    {
+      "model": "non_gold_critical_only",
+      "features": 9,
+      "full_auc": 0.7792774318198225,
+      "fine_spatial_auc": 0.7744402873783721,
+      "coarse_region_auc": 0.7726361067764819,
+      "top10_enrichment": 2.4690080258008473
+    },
+    {
+      "model": "geochemistry_plus_non_gold_critical",
+      "features": 30,
+      "full_auc": 0.7598100144209109,
+      "fine_spatial_auc": 0.7466991247414599,
+      "coarse_region_auc": 0.7314969360496545,
+      "top10_enrichment": 2.1240233427437425
+    },
+    {
+      "model": "all_nonleaky_real_layers",
+      "features": 31,
+      "full_auc": 0.7677335076933576,
+      "fine_spatial_auc": 0.7547718638812699,
+      "coarse_region_auc": 0.7393382628570209,
+      "top10_enrichment": 2.157845370494439
+    }
+  ],
+  "best_fine_spatial": {
+    "folds": [
+      {
+        "fold": 1,
+        "heldout": [
+          "42_-115",
+          "39_-118",
+          "42_-119",
+          "40_-121",
+          "42_-121",
+          "40_-115",
+          "35_-119",
+          "38_-119",
+          "38_-118",
+          "41_-115",
+          "37_-119",
+          "39_-120"
+        ],
+        "n": 852,
+        "positives": 336,
+        "auc": 0.7906861387966039
+      },
+      {
+        "fold": 2,
+        "heldout": [
+          "41_-120",
+          "40_-116",
+          "37_-115",
+          "42_-118",
+          "40_-119",
+          "38_-121",
+          "36_-120",
+          "37_-121",
+          "37_-116",
+          "39_-121",
+          "38_-117"
+        ],
+        "n": 750,
+        "positives": 230,
+        "auc": 0.7442642140468227
+      },
+      {
+        "fold": 3,
+        "heldout": [
+          "40_-120",
+          "35_-115",
+          "40_-118",
+          "36_-121",
+          "36_-118",
+          "41_-117",
+          "41_-119",
+          "39_-119",
+          "35_-116",
+          "41_-121",
+          "37_-120"
+        ],
+        "n": 920,
+        "positives": 400,
+        "auc": 0.7458990384615385
+      },
+      {
+        "fold": 4,
+        "heldout": [
+          "41_-116",
+          "35_-120",
+          "42_-116",
+          "36_-117",
+          "35_-121",
+          "38_-116",
+          "35_-118",
+          "37_-117",
+          "36_-115",
+          "41_-118",
+          "42_-117"
+        ],
+        "n": 850,
+        "positives": 203,
+        "auc": 0.7597703687348201
+      },
+      {
+        "fold": 5,
+        "heldout": [
+          "39_-117",
+          "40_-117",
+          "39_-116",
+          "35_-117",
+          "38_-115",
+          "39_-115",
+          "36_-116",
+          "42_-120",
+          "37_-118",
+          "36_-119",
+          "38_-120"
+        ],
+        "n": 1020,
+        "positives": 310,
+        "auc": 0.7874057246706043
+      }
+    ],
+    "pooled_auc": 0.7744402873783721
+  },
+  "best_coarse_region": {
+    "folds": [
+      {
+        "fold": 1,
+        "heldout": [
+          "NE"
+        ],
+        "n": 1080,
+        "positives": 253,
+        "auc": 0.7607190139128523
+      },
+      {
+        "fold": 2,
+        "heldout": [
+          "NW"
+        ],
+        "n": 1116,
+        "positives": 490,
+        "auc": 0.7503520897176762
+      },
+      {
+        "fold": 3,
+        "heldout": [
+          "SE"
+        ],
+        "n": 1080,
+        "positives": 300,
+        "auc": 0.7393205128205128
+      },
+      {
+        "fold": 4,
+        "heldout": [
+          "SW"
+        ],
+        "n": 1116,
+        "positives": 436,
+        "auc": 0.7942424446842957
+      }
+    ],
+    "pooled_auc": 0.7726361067764819
+  },
+  "warning": "Non-gold critical layer excludes MRDS records that mention gold/Au to reduce leakage."
+}

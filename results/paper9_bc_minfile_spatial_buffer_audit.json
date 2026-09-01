@@ -1,0 +1,64 @@
+{
+  "purpose": "Independent-province spatial-buffer leakage audit.",
+  "minfile_features_downloaded": 10000,
+  "gold_labels": "BC MINFILE records with commodity code AU",
+  "feature_policy": "All AU-labelled records are excluded from context features. For each buffer, non-gold context records within the stated distance of any BC gold label are also excluded.",
+  "results": [
+    {
+      "context_exclusion_buffer_km": 25.0,
+      "method": "NGETF multi-scale PU logistic",
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "auc": 0.7389702415668141,
+      "auc_ci_95_low": 0.7109471469125208,
+      "auc_ci_95_high": 0.7644644719531771,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 31,
+      "top10_enrichment": 1.1032028469750892,
+      "nongold_context_records_removed": 10791,
+      "nongold_context_records_remaining": 499
+    },
+    {
+      "context_exclusion_buffer_km": 25.0,
+      "method": "MaxEnt-style presence-background logistic",
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "auc": 0.7438560587275921,
+      "auc_ci_95_low": 0.7152487156435973,
+      "auc_ci_95_high": 0.7677925633100291,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 26,
+      "top10_enrichment": 0.9252669039145909,
+      "nongold_context_records_removed": 10791,
+      "nongold_context_records_remaining": 499
+    },
+    {
+      "context_exclusion_buffer_km": 50.0,
+      "method": "NGETF multi-scale PU logistic",
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "auc": 0.6162869884996455,
+      "auc_ci_95_low": 0.5864538163711889,
+      "auc_ci_95_high": 0.6458381023969805,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 9,
+      "top10_enrichment": 0.3202846975088968,
+      "nongold_context_records_removed": 11118,
+      "nongold_context_records_remaining": 172
+    },
+    {
+      "context_exclusion_buffer_km": 50.0,
+      "method": "MaxEnt-style presence-background logistic",
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "auc": 0.622506888687884,
+      "auc_ci_95_low": 0.5934325853360195,
+      "auc_ci_95_high": 0.6528623023243111,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 3,
+      "top10_enrichment": 0.10676156583629895,
+      "nongold_context_records_removed": 11118,
+      "nongold_context_records_remaining": 172
+    }
+  ]
+}

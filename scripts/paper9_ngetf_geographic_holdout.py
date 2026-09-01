@@ -16,7 +16,7 @@ from paper9_exact_gis_baseline_benchmark import (
     top_metrics,
 )
 
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
 GRID = PROJECT / "data" / "processed" / "western_us_gold_transfer_grid_full_geology_fault_gravity.csv"
 OUT = PROJECT / "results" / "paper9_ngetf_geographic_holdout.csv"
 

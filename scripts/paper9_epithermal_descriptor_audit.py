@@ -14,8 +14,7 @@ from pathlib import Path
 import numpy as np
 
 
-# Resolve the repository root so the audit runs after a normal clone.
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
 GRID_PATH = PROJECT / "data" / "processed" / "nevada_gold_pu_grid_nonleaky_real_layers.csv"
 POINT_PATH = PROJECT / "data" / "processed" / "mrds_gold_nevada_positive_points.csv"
 RESULTS = PROJECT / "results"

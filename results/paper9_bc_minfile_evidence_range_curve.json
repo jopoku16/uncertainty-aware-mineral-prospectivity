@@ -1,0 +1,98 @@
+{
+  "definition": "Retained discrimination D(b) = (AUC(b)-0.5)/(AUC(0)-0.5), where b is the exclusion distance applied to non-gold context around known gold evaluation labels.",
+  "interpretation": "This is an audit-only estimate of evidence locality, not a parameter available when forecasting unknown targets.",
+  "half_retained_discrimination_range_km": 26.99800217683957,
+  "results": [
+    {
+      "context_exclusion_buffer_km": 0.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 5425,
+      "auc": 0.958451346131683,
+      "auc_ci_95_low": 0.9476865768077146,
+      "auc_ci_95_high": 0.9670045028060844,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 118,
+      "top10_enrichment": 4.199288256227758,
+      "retained_discrimination": 1.0
+    },
+    {
+      "context_exclusion_buffer_km": 5.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 2510,
+      "auc": 0.9434202117071024,
+      "auc_ci_95_low": 0.9318246400095737,
+      "auc_ci_95_high": 0.9548374925048425,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 110,
+      "top10_enrichment": 3.914590747330961,
+      "retained_discrimination": 0.9672132396351103
+    },
+    {
+      "context_exclusion_buffer_km": 10.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 1359,
+      "auc": 0.9028878357471389,
+      "auc_ci_95_low": 0.8867808743625437,
+      "auc_ci_95_high": 0.9182589013462064,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 87,
+      "top10_enrichment": 3.096085409252669,
+      "retained_discrimination": 0.8788017292273708
+    },
+    {
+      "context_exclusion_buffer_km": 25.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 386,
+      "auc": 0.7389702415668141,
+      "auc_ci_95_low": 0.7139938498289671,
+      "auc_ci_95_high": 0.76481367663298,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 31,
+      "top10_enrichment": 1.1032028469750892,
+      "retained_discrimination": 0.5212554038355329
+    },
+    {
+      "context_exclusion_buffer_km": 50.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 137,
+      "auc": 0.6170413391120315,
+      "auc_ci_95_low": 0.5816347076945744,
+      "auc_ci_95_high": 0.6471470905352329,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 9,
+      "top10_enrichment": 0.3202846975088968,
+      "retained_discrimination": 0.2552971871488697
+    },
+    {
+      "context_exclusion_buffer_km": 75.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 85,
+      "auc": 0.5875203866745361,
+      "auc_ci_95_low": 0.5525237436990592,
+      "auc_ci_95_high": 0.6188649884871227,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 4,
+      "top10_enrichment": 0.1423487544483986,
+      "retained_discrimination": 0.1909044163857624
+    },
+    {
+      "context_exclusion_buffer_km": 100.0,
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "all_nongold_context_records_remaining": 55,
+      "auc": 0.5615197370948422,
+      "auc_ci_95_low": 0.5282273999782596,
+      "auc_ci_95_high": 0.5909626388416548,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 9,
+      "top10_enrichment": 0.3202846975088968,
+      "retained_discrimination": 0.13419032927688593
+    }
+  ]
+}

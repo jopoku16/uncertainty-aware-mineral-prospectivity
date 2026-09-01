@@ -1,0 +1,31 @@
+{
+  "M0_coordinates": {
+    "n_features": 2,
+    "mean_auc": 0.5149,
+    "min_auc": 0.4121,
+    "max_auc": 0.5733
+  },
+  "M1_effort_proxy": {
+    "n_features": 6,
+    "mean_auc": 0.8267,
+    "min_auc": 0.7673,
+    "max_auc": 0.9427
+  },
+  "M2_ngetf": {
+    "n_features": 60,
+    "mean_auc": 0.853,
+    "min_auc": 0.7791,
+    "max_auc": 0.889
+  },
+  "M3_full": {
+    "n_features": 164,
+    "mean_auc": 0.8499,
+    "min_auc": 0.7918,
+    "max_auc": 0.9234
+  },
+  "interpretation": {
+    "mean_auc_gain_full_over_effort_proxy": 0.0232,
+    "effort_proxy_explains_most_of_signal": true,
+    "note": "If the gain is small, proximity to any recorded occurrence accounts for most of the discrimination and the exploration-intensity objection stands. If it is large, the transfer field carries information beyond survey proximity."
+  }
+}

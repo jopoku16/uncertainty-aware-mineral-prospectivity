@@ -699,7 +699,7 @@ def draw_chart(summary, out):
     axes[0].set_title("AUC")
     axes[1].bar(states, [r["top10_enrichment"] for r in rows], color="#b2182b")
     axes[1].set_title("Top-10% enrichment")
-    fig.suptitle("Mapped Geology + Fault + Gravity Benchmark")
+    fig.suptitle("Mapped Geology + Fault + Gravity Stress Test")
     fig.tight_layout()
     fig.savefig(out, bbox_inches="tight")
     plt.close(fig)
@@ -804,7 +804,7 @@ This benchmark adds three hard public geoscience layers:
 - USGS gravity anomaly grid features.
 - Standard prospectivity baselines: weights of evidence, a transparent MaxEnt-style feature-class model, logistic regression, random forest, and XGBoost.
 
-It is a public-data benchmark. Exact polygon containment is now used. A company should still replace the simplified regional fault-intersection proxy with a local structural interpretation and field validation workflow.
+It is a public-data stress test. Exact polygon containment is now used. A company should still replace the simplified regional fault-intersection proxy with a local structural interpretation and field validation workflow.
 
 ```json
 {json.dumps(metrics, indent=2)}

@@ -1,0 +1,68 @@
+{
+  "source": "BC Geological Survey MINFILE MapServer layer 61",
+  "source_url": "https://delivery.maps.gov.bc.ca/arcgis/rest/services/whse/bcgw_pub_whse_mineral_tenure/MapServer/61/query",
+  "minfile_features_downloaded": 10000,
+  "minfile_gold_points_in_test_bbox": 4522,
+  "mrds_gold_points_in_train_bbox": 38987,
+  "mrds_non_gold_context_counts": {
+    "all_nongold": 45841,
+    "copper": 6986,
+    "silver": 4461,
+    "lead_zinc": 4017,
+    "moly_tungsten": 3568,
+    "uranium": 5358,
+    "nickel_cobalt": 244,
+    "tin": 85
+  },
+  "minfile_non_gold_context_counts": {
+    "all_nongold": 5425,
+    "copper": 2343,
+    "silver": 1398,
+    "lead_zinc": 1442,
+    "moly_tungsten": 569,
+    "uranium": 0,
+    "nickel_cobalt": 98,
+    "tin": 15
+  },
+  "grid_step_degrees": 0.5,
+  "positive_radius_km": 20.0,
+  "feature_columns": [
+    "distance_to_all_nongold_km",
+    "distance_to_copper_km",
+    "distance_to_silver_km",
+    "distance_to_lead_zinc_km",
+    "distance_to_moly_tungsten_km",
+    "distance_to_uranium_km",
+    "distance_to_nickel_cobalt_km",
+    "distance_to_tin_km"
+  ],
+  "results": [
+    {
+      "method": "NGETF multi-scale PU logistic",
+      "train_labels": "MRDS western US gold occurrences",
+      "test_labels": "BC Geological Survey MINFILE gold commodity records",
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "auc": 0.9583465752132961,
+      "auc_ci_95_low": 0.9490155186676761,
+      "auc_ci_95_high": 0.9672742542132038,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 118,
+      "top10_enrichment": 4.199288256227758
+    },
+    {
+      "method": "MaxEnt-style presence-background logistic",
+      "train_labels": "MRDS western US gold occurrences",
+      "test_labels": "BC Geological Survey MINFILE gold commodity records",
+      "test_cells": 1300,
+      "test_positive_cells": 281,
+      "auc": 0.9603861157578953,
+      "auc_ci_95_low": 0.9505032847602738,
+      "auc_ci_95_high": 0.9703137052764502,
+      "top10_cells": 130,
+      "top10_gold_positive_cells": 122,
+      "top10_enrichment": 4.341637010676157
+    }
+  ],
+  "scope": "Independent catalogue and province validation. MINFILE gold records are never used as feature context."
+}

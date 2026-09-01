@@ -1,0 +1,9 @@
+feature_set,test_state,train_states,test_cells,test_positive_cells,auc,top10_known_positive_rate,test_overall_known_positive_rate,top10_enrichment,top10_known_positive_count
+ngetf_only,Nevada,"Arizona, California, Utah",725,224,0.7831123467351012,0.8055555555555556,0.30896551724137933,2.607266865079365,58
+ngetf_only,Arizona,"Nevada, California, Utah",600,92,0.8577327969873331,0.6166666666666667,0.15333333333333332,4.021739130434783,37
+ngetf_only,California,"Nevada, Arizona, Utah",1677,143,0.8666359715903392,0.5773809523809523,0.08527131782945736,6.771103896103895,97
+ngetf_only,Utah,"Nevada, Arizona, California",441,27,0.8940776525317589,0.2727272727272727,0.061224489795918366,4.454545454545454,12
+ngetf_plus_geology_structure_geophysics,Nevada,"Arizona, California, Utah",725,224,0.7874251497005988,0.7916666666666666,0.30896551724137933,2.5623139880952377,57
+ngetf_plus_geology_structure_geophysics,Arizona,"Nevada, California, Utah",600,92,0.8773964395754879,0.6666666666666666,0.15333333333333332,4.3478260869565215,40
+ngetf_plus_geology_structure_geophysics,California,"Nevada, Arizona, Utah",1677,143,0.8377202979549785,0.6011904761904762,0.08527131782945736,7.050324675324675,101
+ngetf_plus_geology_structure_geophysics,Utah,"Nevada, Arizona, California",441,27,0.9261048488101629,0.4090909090909091,0.061224489795918366,6.6818181818181825,18

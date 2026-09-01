@@ -1,0 +1,120 @@
+{
+  "purpose": "Add mapped SGMC lithology polygons, mapped SGMC fault traces, and USGS gravity grid features to the western-state transfer benchmark.",
+  "warning": "Lithology containment uses exact ray-casting against SGMC polygon rings. Fault density uses sampled fault vertices and segment midpoints, and intersection density is a reproducible crossing proxy from locally bucketed trace segments. These are public-data research features, not a substitute for specialist structural interpretation or field validation.",
+  "sources": {
+    "sgmc_polygons": "https://mrdata.usgs.gov/geology/state/geol_poly.zip",
+    "sgmc_faults_wfs": "https://mrdata.usgs.gov/services/wfs/sgmc",
+    "gravity_grid": "https://mrdata.usgs.gov/gravity/bouguer/"
+  },
+  "source_counts": {
+    "mode": "completed exact SGMC feature table",
+    "note": "Exact point-in-polygon containment and mapped-fault density were computed before this comparison."
+  },
+  "baseline_feature_count": 107,
+  "full_feature_count": 164,
+  "summary": [
+    {
+      "feature_set": "geology_plus_magnetic_baseline",
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.7858390362132877,
+      "top10_known_positive_rate": 0.6805555555555556,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.2026909722222223,
+      "top10_known_positive_count": 49
+    },
+    {
+      "feature_set": "geology_plus_magnetic_baseline",
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.8698861691201644,
+      "top10_known_positive_rate": 0.6833333333333333,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.4565217391304355,
+      "top10_known_positive_count": 41
+    },
+    {
+      "feature_set": "geology_plus_magnetic_baseline",
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.8470154356725412,
+      "top10_known_positive_rate": 0.5595238095238095,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 6.561688311688312,
+      "top10_known_positive_count": 94
+    },
+    {
+      "feature_set": "geology_plus_magnetic_baseline",
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.9246734657362676,
+      "top10_known_positive_rate": 0.4318181818181818,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 7.053030303030304,
+      "top10_known_positive_count": 19
+    },
+    {
+      "feature_set": "full_mapped_geology_fault_gravity_magnetic",
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.7918359709153122,
+      "top10_known_positive_rate": 0.7638888888888888,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.4724082341269837,
+      "top10_known_positive_count": 55
+    },
+    {
+      "feature_set": "full_mapped_geology_fault_gravity_magnetic",
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.890919205751455,
+      "top10_known_positive_rate": 0.7333333333333333,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.782608695652174,
+      "top10_known_positive_count": 44
+    },
+    {
+      "feature_set": "full_mapped_geology_fault_gravity_magnetic",
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.7933051303325097,
+      "top10_known_positive_rate": 0.4226190476190476,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 4.9561688311688314,
+      "top10_known_positive_count": 71
+    },
+    {
+      "feature_set": "full_mapped_geology_fault_gravity_magnetic",
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.9234210055466094,
+      "top10_known_positive_rate": 0.45454545454545453,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 7.424242424242424,
+      "top10_known_positive_count": 20
+    }
+  ],
+  "files": {
+    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid_full_geology_fault_gravity.csv",
+    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_full_geology_fault_gravity_transfer_summary.csv",
+    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_full_geology_fault_gravity_transfer_benchmark.pdf",
+    "baseline_summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_established_baseline_comparison.csv",
+    "baseline_figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_established_baseline_comparison.pdf"
+  }
+}

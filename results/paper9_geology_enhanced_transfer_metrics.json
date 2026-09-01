@@ -1,0 +1,150 @@
+{
+  "purpose": "Add real MRDS-derived structural, lithologic, alteration, and geophysical-indicator layers to the cross-state transfer test.",
+  "warning": "These are MRDS-derived evidence layers, not full-resolution magnetic/gravity rasters. They strengthen geological context but do not prove gold presence.",
+  "mrds_records_scanned": 304632,
+  "non_gold_geo_records_used": 12329,
+  "geo_category_counts": {
+    "Nevada": {
+      "fault_structure": 2020,
+      "intrusive_plutonic": 1333,
+      "volcanic": 830,
+      "carbonate_sedimentary": 1652,
+      "metamorphic": 677,
+      "alteration": 1164,
+      "geophysical_indicator": 156
+    },
+    "Arizona": {
+      "fault_structure": 1083,
+      "intrusive_plutonic": 847,
+      "volcanic": 704,
+      "carbonate_sedimentary": 1081,
+      "metamorphic": 548,
+      "alteration": 673,
+      "geophysical_indicator": 84
+    },
+    "California": {
+      "fault_structure": 542,
+      "intrusive_plutonic": 237,
+      "volcanic": 135,
+      "carbonate_sedimentary": 807,
+      "metamorphic": 196,
+      "alteration": 371,
+      "geophysical_indicator": 84
+    },
+    "Utah": {
+      "fault_structure": 2165,
+      "intrusive_plutonic": 622,
+      "volcanic": 754,
+      "carbonate_sedimentary": 3069,
+      "metamorphic": 941,
+      "alteration": 1270,
+      "geophysical_indicator": 184
+    }
+  },
+  "base_features": 60,
+  "geology_enhanced_features": 102,
+  "summary": [
+    {
+      "feature_set": "ngetf_only",
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.7831123467351012,
+      "top10_known_positive_rate": 0.8055555555555556,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.607266865079365,
+      "top10_known_positive_count": 58
+    },
+    {
+      "feature_set": "ngetf_only",
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.8577327969873331,
+      "top10_known_positive_rate": 0.6166666666666667,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.021739130434783,
+      "top10_known_positive_count": 37
+    },
+    {
+      "feature_set": "ngetf_only",
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.8666359715903392,
+      "top10_known_positive_rate": 0.5773809523809523,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 6.771103896103895,
+      "top10_known_positive_count": 97
+    },
+    {
+      "feature_set": "ngetf_only",
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.8940776525317589,
+      "top10_known_positive_rate": 0.2727272727272727,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 4.454545454545454,
+      "top10_known_positive_count": 12
+    },
+    {
+      "feature_set": "ngetf_plus_geology_structure_geophysics",
+      "test_state": "Nevada",
+      "train_states": "Arizona, California, Utah",
+      "test_cells": 725,
+      "test_positive_cells": 224,
+      "auc": 0.7874251497005988,
+      "top10_known_positive_rate": 0.7916666666666666,
+      "test_overall_known_positive_rate": 0.30896551724137933,
+      "top10_enrichment": 2.5623139880952377,
+      "top10_known_positive_count": 57
+    },
+    {
+      "feature_set": "ngetf_plus_geology_structure_geophysics",
+      "test_state": "Arizona",
+      "train_states": "Nevada, California, Utah",
+      "test_cells": 600,
+      "test_positive_cells": 92,
+      "auc": 0.8773964395754879,
+      "top10_known_positive_rate": 0.6666666666666666,
+      "test_overall_known_positive_rate": 0.15333333333333332,
+      "top10_enrichment": 4.3478260869565215,
+      "top10_known_positive_count": 40
+    },
+    {
+      "feature_set": "ngetf_plus_geology_structure_geophysics",
+      "test_state": "California",
+      "train_states": "Nevada, Arizona, Utah",
+      "test_cells": 1677,
+      "test_positive_cells": 143,
+      "auc": 0.8377202979549785,
+      "top10_known_positive_rate": 0.6011904761904762,
+      "test_overall_known_positive_rate": 0.08527131782945736,
+      "top10_enrichment": 7.050324675324675,
+      "top10_known_positive_count": 101
+    },
+    {
+      "feature_set": "ngetf_plus_geology_structure_geophysics",
+      "test_state": "Utah",
+      "train_states": "Nevada, Arizona, California",
+      "test_cells": 441,
+      "test_positive_cells": 27,
+      "auc": 0.9261048488101629,
+      "top10_known_positive_rate": 0.4090909090909091,
+      "test_overall_known_positive_rate": 0.061224489795918366,
+      "top10_enrichment": 6.6818181818181825,
+      "top10_known_positive_count": 18
+    }
+  ],
+  "files": {
+    "enhanced_grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid_geology_enhanced.csv",
+    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_geology_enhanced_transfer_summary.csv",
+    "targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_geology_enhanced_new_region_targets.csv",
+    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_geology_enhanced_transfer_benchmark.pdf"
+  }
+}

@@ -108,7 +108,7 @@ def main():
     (RESULTS / "paper9_epithermal_geology_bundle_audit.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
     (NOTES / "epithermal_geology_bundle_audit.md").write_text(
         "# Nevada epithermal geology-bundle audit\n\n"
-        "This audit is a reproducible public-data analysis. It defines a proxy subset from MRDS records carrying explicit epithermal descriptors, then compares a non-target mineral-context model with a geology-and-structure bundle selected for epithermal systems. "
+        "This audit is a reproducible public-data stress test. It defines a proxy subset from MRDS records carrying explicit epithermal descriptors, then compares a non-target mineral-context model with a geology-and-structure bundle selected for epithermal systems. "
         "The bundle uses volcanic, fault/structure, alteration, magnetic, gravity, and non-target mineral-context variables. It excludes gold-occurrence distance, target labels, and mine/prospect proximity. "
         "The results cannot replace a geologist-curated deposit-model inventory, local structural interpretation, sampling, or drilling.\n",
         encoding="utf-8",

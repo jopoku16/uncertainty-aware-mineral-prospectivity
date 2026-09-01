@@ -1,0 +1,307 @@
+{
+  "method_name": "NGETF: Non-Gold Evidence Transfer Field",
+  "method_summary": "Multi-scale spatial evidence kernels from non-gold critical-mineral systems, combined with positive-unlabeled learning and regional holdout validation.",
+  "best_model": "ngetf_plus_usmin",
+  "model_comparison": [
+    {
+      "model": "linear_non_gold_distances",
+      "n_features": 54,
+      "full_auc": 0.7805368534004035,
+      "fine_spatial_auc": 0.7772381251469538,
+      "coarse_quadrant_auc": 0.7738651221228101,
+      "lat_band_auc": 0.7755209852919707,
+      "top10_enrichment": 2.421657186949872,
+      "top10_positive_rate": 0.8154897494305239
+    },
+    {
+      "model": "ngetf_transfer_field",
+      "n_features": 54,
+      "full_auc": 0.7805368534004035,
+      "fine_spatial_auc": 0.7772381251469538,
+      "coarse_quadrant_auc": 0.7738651221228101,
+      "lat_band_auc": 0.7755209852919707,
+      "top10_enrichment": 2.421657186949872,
+      "top10_positive_rate": 0.8154897494305239
+    },
+    {
+      "model": "ngetf_plus_geochemistry",
+      "n_features": 75,
+      "full_auc": 0.7780700025787272,
+      "fine_spatial_auc": 0.768194707597636,
+      "coarse_quadrant_auc": 0.7569381339902936,
+      "lat_band_auc": 0.765309132756172,
+      "top10_enrichment": 2.4081283758495933,
+      "top10_positive_rate": 0.8109339407744874
+    },
+    {
+      "model": "ngetf_plus_usmin",
+      "n_features": 55,
+      "full_auc": 0.7849986781411903,
+      "fine_spatial_auc": 0.7813401814671913,
+      "coarse_quadrant_auc": 0.7777445862396238,
+      "lat_band_auc": 0.7794487280097355,
+      "top10_enrichment": 2.4284215925000114,
+      "top10_positive_rate": 0.8177676537585421
+    },
+    {
+      "model": "full_ngetf",
+      "n_features": 76,
+      "full_auc": 0.7839393342241664,
+      "fine_spatial_auc": 0.7742822213819889,
+      "coarse_quadrant_auc": 0.7632280465247879,
+      "lat_band_auc": 0.7723448104101662,
+      "top10_enrichment": 2.374306348098897,
+      "top10_positive_rate": 0.7995444191343963
+    }
+  ],
+  "best_features": [
+    "distance_to_nongold_critical_mineral_km_kernel_5km",
+    "distance_to_nongold_critical_mineral_km_kernel_10km",
+    "distance_to_nongold_critical_mineral_km_kernel_25km",
+    "distance_to_nongold_critical_mineral_km_kernel_50km",
+    "distance_to_nongold_critical_mineral_km_kernel_100km",
+    "distance_to_nongold_critical_mineral_km_inverse_distance",
+    "distance_to_nongold_copper_km_kernel_5km",
+    "distance_to_nongold_copper_km_kernel_10km",
+    "distance_to_nongold_copper_km_kernel_25km",
+    "distance_to_nongold_copper_km_kernel_50km",
+    "distance_to_nongold_copper_km_kernel_100km",
+    "distance_to_nongold_copper_km_inverse_distance",
+    "distance_to_nongold_lithium_km_kernel_5km",
+    "distance_to_nongold_lithium_km_kernel_10km",
+    "distance_to_nongold_lithium_km_kernel_25km",
+    "distance_to_nongold_lithium_km_kernel_50km",
+    "distance_to_nongold_lithium_km_kernel_100km",
+    "distance_to_nongold_lithium_km_inverse_distance",
+    "distance_to_nongold_nickel_km_kernel_5km",
+    "distance_to_nongold_nickel_km_kernel_10km",
+    "distance_to_nongold_nickel_km_kernel_25km",
+    "distance_to_nongold_nickel_km_kernel_50km",
+    "distance_to_nongold_nickel_km_kernel_100km",
+    "distance_to_nongold_nickel_km_inverse_distance",
+    "distance_to_nongold_cobalt_km_kernel_5km",
+    "distance_to_nongold_cobalt_km_kernel_10km",
+    "distance_to_nongold_cobalt_km_kernel_25km",
+    "distance_to_nongold_cobalt_km_kernel_50km",
+    "distance_to_nongold_cobalt_km_kernel_100km",
+    "distance_to_nongold_cobalt_km_inverse_distance",
+    "distance_to_nongold_rare_earth_km_kernel_5km",
+    "distance_to_nongold_rare_earth_km_kernel_10km",
+    "distance_to_nongold_rare_earth_km_kernel_25km",
+    "distance_to_nongold_rare_earth_km_kernel_50km",
+    "distance_to_nongold_rare_earth_km_kernel_100km",
+    "distance_to_nongold_rare_earth_km_inverse_distance",
+    "distance_to_nongold_graphite_km_kernel_5km",
+    "distance_to_nongold_graphite_km_kernel_10km",
+    "distance_to_nongold_graphite_km_kernel_25km",
+    "distance_to_nongold_graphite_km_kernel_50km",
+    "distance_to_nongold_graphite_km_kernel_100km",
+    "distance_to_nongold_graphite_km_inverse_distance",
+    "distance_to_nongold_uranium_km_kernel_5km",
+    "distance_to_nongold_uranium_km_kernel_10km",
+    "distance_to_nongold_uranium_km_kernel_25km",
+    "distance_to_nongold_uranium_km_kernel_50km",
+    "distance_to_nongold_uranium_km_kernel_100km",
+    "distance_to_nongold_uranium_km_inverse_distance",
+    "distance_to_nongold_manganese_km_kernel_5km",
+    "distance_to_nongold_manganese_km_kernel_10km",
+    "distance_to_nongold_manganese_km_kernel_25km",
+    "distance_to_nongold_manganese_km_kernel_50km",
+    "distance_to_nongold_manganese_km_kernel_100km",
+    "distance_to_nongold_manganese_km_inverse_distance",
+    "distance_to_usmin_mine_feature_km"
+  ],
+  "best_fine_spatial": {
+    "folds": [
+      {
+        "fold": 1,
+        "heldout": [
+          "36_-116",
+          "41_-115",
+          "42_-115",
+          "38_-117",
+          "38_-118",
+          "40_-119",
+          "37_-118",
+          "38_-120",
+          "40_-116",
+          "35_-117",
+          "41_-120",
+          "41_-119"
+        ],
+        "test_cells": 1120,
+        "test_positives": 416,
+        "auc": 0.7853269777097902
+      },
+      {
+        "fold": 2,
+        "heldout": [
+          "42_-116",
+          "37_-120",
+          "41_-117",
+          "39_-121",
+          "36_-121",
+          "41_-121",
+          "39_-115",
+          "40_-115",
+          "37_-117",
+          "42_-120",
+          "36_-118"
+        ],
+        "test_cells": 670,
+        "test_positives": 201,
+        "auc": 0.7880109049634556
+      },
+      {
+        "fold": 3,
+        "heldout": [
+          "37_-115",
+          "38_-115",
+          "39_-116",
+          "35_-118",
+          "37_-119",
+          "42_-121",
+          "39_-119",
+          "36_-115",
+          "36_-119",
+          "36_-117",
+          "35_-120"
+        ],
+        "test_cells": 1002,
+        "test_positives": 287,
+        "auc": 0.7692502619331888
+      },
+      {
+        "fold": 4,
+        "heldout": [
+          "37_-116",
+          "39_-117",
+          "40_-117",
+          "42_-117",
+          "40_-118",
+          "35_-119",
+          "38_-116",
+          "37_-121",
+          "40_-120",
+          "39_-118",
+          "35_-115"
+        ],
+        "test_cells": 930,
+        "test_positives": 320,
+        "auc": 0.764047131147541
+      },
+      {
+        "fold": 5,
+        "heldout": [
+          "41_-118",
+          "42_-118",
+          "38_-121",
+          "39_-120",
+          "42_-119",
+          "40_-121",
+          "36_-120",
+          "35_-116",
+          "41_-116",
+          "38_-119",
+          "35_-121"
+        ],
+        "test_cells": 670,
+        "test_positives": 255,
+        "auc": 0.8016631230805575
+      }
+    ],
+    "pooled_auc": 0.7813401814671913
+  },
+  "best_coarse_quadrant": {
+    "folds": [
+      {
+        "fold": 1,
+        "heldout": [
+          "NE"
+        ],
+        "test_cells": 1080,
+        "test_positives": 253,
+        "auc": 0.7715826048721269
+      },
+      {
+        "fold": 2,
+        "heldout": [
+          "NW"
+        ],
+        "test_cells": 1116,
+        "test_positives": 490,
+        "auc": 0.7549455564973593
+      },
+      {
+        "fold": 3,
+        "heldout": [
+          "SE"
+        ],
+        "test_cells": 1080,
+        "test_positives": 300,
+        "auc": 0.7545897435897436
+      },
+      {
+        "fold": 4,
+        "heldout": [
+          "SW"
+        ],
+        "test_cells": 1116,
+        "test_positives": 436,
+        "auc": 0.7919353750674581
+      }
+    ],
+    "pooled_auc": 0.7777445862396238
+  },
+  "best_lat_band": {
+    "folds": [
+      {
+        "fold": 1,
+        "heldout": [
+          "latband_0"
+        ],
+        "test_cells": 915,
+        "test_positives": 310,
+        "auc": 0.746376966142362
+      },
+      {
+        "fold": 2,
+        "heldout": [
+          "latband_1"
+        ],
+        "test_cells": 915,
+        "test_positives": 284,
+        "auc": 0.8039775897859422
+      },
+      {
+        "fold": 3,
+        "heldout": [
+          "latband_2"
+        ],
+        "test_cells": 915,
+        "test_positives": 372,
+        "auc": 0.8168874631180816
+      },
+      {
+        "fold": 4,
+        "heldout": [
+          "latband_3"
+        ],
+        "test_cells": 915,
+        "test_positives": 329,
+        "auc": 0.7577466103716921
+      },
+      {
+        "fold": 5,
+        "heldout": [
+          "latband_4"
+        ],
+        "test_cells": 732,
+        "test_positives": 184,
+        "auc": 0.7416693113297366
+      }
+    ],
+    "pooled_auc": 0.7794487280097355
+  },
+  "warning": "Forecasts estimate prospectivity under public-data evidence. They do not prove mineral presence without field verification."
+}

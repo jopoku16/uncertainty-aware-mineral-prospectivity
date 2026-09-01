@@ -19,6 +19,8 @@ This repository reproduces public-data experiments for a study of gold prospecti
 
 ## Reproduction
 
+Each script resolves its inputs from a `PROJECT` constant declared near the top of the file. Set it to the path of your local checkout before running anything below; the committed value points at the machine the analysis was run on.
+
 1. Create an environment with `python -m pip install -r requirements.txt`.
 2. Download the public source files listed in `data/SOURCES.md` into `data/raw/`.
 3. The two derived grid tables are included in `data/processed/`, allowing the released holdout tables to be inspected directly.

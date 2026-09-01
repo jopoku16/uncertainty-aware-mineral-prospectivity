@@ -1,0 +1,127 @@
+{
+  "model": "PU bagged logistic with geochemistry, USMIN mine features, and critical-mineral occurrence proximity",
+  "warning": "Pilot diagnostics treat unlabeled cells as negatives only for screening; unlabeled is not confirmed barren.",
+  "layer_meta": {
+    "usmin_points": 121193,
+    "critical_mineral_points_total": 4672,
+    "critical_groups": {
+      "copper": 3280,
+      "lithium": 475,
+      "nickel": 58,
+      "cobalt": 3497,
+      "rare_earth": 279,
+      "graphite": 60,
+      "uranium": 196,
+      "manganese": 229
+    },
+    "output_csv": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\nevada_gold_pu_grid_with_real_layers.csv"
+  },
+  "features_used": [
+    "nearest_FE_ICP40",
+    "nearest_K_ICP40",
+    "nearest_AG_ICP40",
+    "nearest_AS_ICP40",
+    "nearest_AU_ICP40",
+    "nearest_BA_ICP40",
+    "nearest_BI_ICP40",
+    "nearest_CU_ICP40",
+    "nearest_LI_ICP40",
+    "nearest_MN_ICP40",
+    "nearest_MO_ICP40",
+    "nearest_PB_ICP40",
+    "nearest_TH_ICP40",
+    "nearest_U_ICP40",
+    "nearest_ZN_ICP40",
+    "nearest_SB_ICP40",
+    "nearest_AS_AA",
+    "nearest_SE_AA",
+    "nearest_HG_JOB",
+    "nearest_HG_AA",
+    "distance_to_nearest_geochem_sample_km",
+    "distance_to_usmin_mine_feature_km",
+    "distance_to_any_critical_mineral_km",
+    "distance_to_copper_occurrence_km",
+    "distance_to_lithium_occurrence_km",
+    "distance_to_rare_earth_occurrence_km",
+    "distance_to_uranium_occurrence_km",
+    "distance_to_manganese_occurrence_km"
+  ],
+  "records": 4392,
+  "positive_cells": 1479,
+  "unlabeled_cells": 2913,
+  "full_map_pilot_auc": 0.8809296508830458,
+  "spatial_holdout": {
+    "folds": [
+      {
+        "fold": 1,
+        "test_cells": 762,
+        "test_positives": 246,
+        "pilot_auc": 0.8799788869981723
+      },
+      {
+        "fold": 2,
+        "test_cells": 830,
+        "test_positives": 314,
+        "pilot_auc": 0.8748950772725028
+      },
+      {
+        "fold": 3,
+        "test_cells": 940,
+        "test_positives": 300,
+        "pilot_auc": 0.8985677083333333
+      },
+      {
+        "fold": 4,
+        "test_cells": 930,
+        "test_positives": 273,
+        "pilot_auc": 0.8779835081204944
+      },
+      {
+        "fold": 5,
+        "test_cells": 930,
+        "test_positives": 346,
+        "pilot_auc": 0.8553676063029535
+      }
+    ],
+    "pooled_auc": 0.8768698383386405
+  },
+  "top_5_percent": {
+    "top_fraction": 0.05,
+    "cells": 220,
+    "known_positive_cells": 210,
+    "top_positive_rate": 0.9545454545454546,
+    "overall_positive_rate": 0.33674863387978143,
+    "enrichment": 2.8345933984879217,
+    "recall": 0.14198782961460446
+  },
+  "top_10_percent": {
+    "top_fraction": 0.1,
+    "cells": 439,
+    "known_positive_cells": 408,
+    "top_positive_rate": 0.929384965831435,
+    "overall_positive_rate": 0.33674863387978143,
+    "enrichment": 2.7598774644568373,
+    "recall": 0.27586206896551724
+  },
+  "top_20_percent": {
+    "top_fraction": 0.2,
+    "cells": 878,
+    "known_positive_cells": 755,
+    "top_positive_rate": 0.8599088838268792,
+    "overall_positive_rate": 0.33674863387978143,
+    "enrichment": 2.5535630951775885,
+    "recall": 0.5104800540906017
+  },
+  "decision_zone_counts": {
+    "explore_now": 262,
+    "collect_more_data": 178,
+    "expert_review": 3045,
+    "low_priority": 907
+  },
+  "decision_zone_positive_rates": {
+    "explore_now": 0.9618320610687023,
+    "collect_more_data": 0.8820224719101124,
+    "expert_review": 0.3385878489326765,
+    "low_priority": 0.04299889746416759
+  }
+}

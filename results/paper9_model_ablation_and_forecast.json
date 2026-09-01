@@ -1,0 +1,90 @@
+{
+  "best_model": "critical_context_only",
+  "best_spatial_holdout_auc": 0.89231365214386,
+  "ablation_summary": [
+    {
+      "model": "geochemistry_only",
+      "n_features": 21,
+      "full_map_auc": 0.6447669826361834,
+      "spatial_holdout_auc": 0.6165281790356211,
+      "top_10_positive_rate": 0.5694760820045558,
+      "top_10_enrichment": 1.6911013875348269
+    },
+    {
+      "model": "usmin_only",
+      "n_features": 1,
+      "full_map_auc": 0.6308444089782415,
+      "spatial_holdout_auc": 0.613071849003105,
+      "top_10_positive_rate": 0.6446469248291572,
+      "top_10_enrichment": 1.914326770689424
+    },
+    {
+      "model": "critical_context_only",
+      "n_features": 9,
+      "full_map_auc": 0.8939001148241533,
+      "spatial_holdout_auc": 0.89231365214386,
+      "top_10_positive_rate": 1.0,
+      "top_10_enrichment": 2.969574036511156
+    },
+    {
+      "model": "geochemistry_plus_critical",
+      "n_features": 30,
+      "full_map_auc": 0.8797315059882873,
+      "spatial_holdout_auc": 0.8756795851382683,
+      "top_10_positive_rate": 0.9407744874715261,
+      "top_10_enrichment": 2.793699492207534
+    },
+    {
+      "model": "all_real_layers",
+      "n_features": 31,
+      "full_map_auc": 0.881440057822909,
+      "spatial_holdout_auc": 0.8767375364033417,
+      "top_10_positive_rate": 0.9384965831435079,
+      "top_10_enrichment": 2.7869350866573948
+    }
+  ],
+  "best_model_features": [
+    "distance_to_copper_occurrence_km",
+    "distance_to_lithium_occurrence_km",
+    "distance_to_nickel_occurrence_km",
+    "distance_to_cobalt_occurrence_km",
+    "distance_to_rare_earth_occurrence_km",
+    "distance_to_graphite_occurrence_km",
+    "distance_to_uranium_occurrence_km",
+    "distance_to_manganese_occurrence_km",
+    "distance_to_any_critical_mineral_km"
+  ],
+  "best_model_folds": [
+    {
+      "fold": 1,
+      "test_cells": 1020,
+      "test_positives": 438,
+      "pilot_auc": 0.896683613425599
+    },
+    {
+      "fold": 2,
+      "test_cells": 832,
+      "test_positives": 274,
+      "pilot_auc": 0.8685477330403161
+    },
+    {
+      "fold": 3,
+      "test_cells": 930,
+      "test_positives": 305,
+      "pilot_auc": 0.8958740983606558
+    },
+    {
+      "fold": 4,
+      "test_cells": 680,
+      "test_positives": 154,
+      "pilot_auc": 0.899930867611476
+    },
+    {
+      "fold": 5,
+      "test_cells": 930,
+      "test_positives": 308,
+      "pilot_auc": 0.8981031026850963
+    }
+  ],
+  "warning": "These are positive-unlabeled prospectivity forecasts. Unlabeled cells are not confirmed barren."
+}

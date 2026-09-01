@@ -1,0 +1,81 @@
+{
+  "M0_coordinates": {
+    "n_features": 2,
+    "per_state_mean": {
+      "Nevada": 0.5325,
+      "Arizona": 0.4097,
+      "California": 0.5753,
+      "Utah": 0.5288
+    },
+    "per_state_sd": {
+      "Nevada": 0.0031,
+      "Arizona": 0.0059,
+      "California": 0.0021,
+      "Utah": 0.0089
+    },
+    "mean_auc": 0.5116
+  },
+  "M1_effort_proxy": {
+    "n_features": 6,
+    "per_state_mean": {
+      "Nevada": 0.7791,
+      "Arizona": 0.8178,
+      "California": 0.9427,
+      "Utah": 0.7673
+    },
+    "per_state_sd": {
+      "Nevada": 0.0,
+      "Arizona": 0.0,
+      "California": 0.0,
+      "Utah": 0.0
+    },
+    "mean_auc": 0.8267
+  },
+  "M2_ngetf": {
+    "n_features": 60,
+    "per_state_mean": {
+      "Nevada": 0.7784,
+      "Arizona": 0.8578,
+      "California": 0.8783,
+      "Utah": 0.8895
+    },
+    "per_state_sd": {
+      "Nevada": 0.0029,
+      "Arizona": 0.0011,
+      "California": 0.0108,
+      "Utah": 0.0044
+    },
+    "mean_auc": 0.851
+  },
+  "M3_full": {
+    "n_features": 164,
+    "per_state_mean": {
+      "Nevada": 0.7926,
+      "Arizona": 0.8924,
+      "California": 0.7932,
+      "Utah": 0.9234
+    },
+    "per_state_sd": {
+      "Nevada": 0.0036,
+      "Arizona": 0.002,
+      "California": 0.0105,
+      "Utah": 0.0031
+    },
+    "mean_auc": 0.8504
+  },
+  "claim_stability": {
+    "seeds": 5,
+    "california_effort_proxy_beats_full_in_seeds": 5,
+    "california_claim_survives_all_seeds": true,
+    "mean_gain_full_over_effort_per_seed": [
+      0.0231,
+      0.0214,
+      0.0255,
+      0.0223,
+      0.026
+    ],
+    "mean_gain_full_over_effort_mean": 0.0237,
+    "gain_positive_in_all_seeds": true,
+    "ngetf_only_beats_full_in_seeds": 3
+  }
+}

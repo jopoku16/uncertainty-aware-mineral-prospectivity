@@ -20,8 +20,7 @@ from reportlab.lib.colors import HexColor
 from reportlab.pdfgen import canvas
 
 
-# Resolve the repository root so the audit runs after a normal clone.
-PROJECT = Path(__file__).resolve().parents[1]
+PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
 RAW = PROJECT / "data" / "raw"
 RESULTS = PROJECT / "results"
 FIGURES = PROJECT / "figures"

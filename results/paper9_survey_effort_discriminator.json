@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "critical_records": 27551,
+    "noncritical_records": 19497,
+    "gold_records_excluded": 39299
+  },
+  "seeds": [
+    818,
+    202,
+    4711
+  ],
+  "mean_auc": {
+    "A_critical_nearest": 0.7803,
+    "B_noncritical_nearest": 0.735,
+    "C_noncritical_density": 0.7629,
+    "D_critical_plus_effort": 0.8039
+  },
+  "critical_advantage_over_noncritical": 0.0453,
+  "interpretation": "If A is close to B, geologically irrelevant records predict gold about as well as critical-mineral records, and the signal should be described as survey effort rather than mineral-system context. A clear margin for A supports the mineral-system reading.",
+  "per_state": {
+    "A_critical_nearest": {
+      "Nevada": 0.783869760479042,
+      "Arizona": 0.7894556658678534,
+      "California": 0.8018572040736317,
+      "Utah": 0.7461084272678477
+    },
+    "B_noncritical_nearest": {
+      "Nevada": 0.7211559024807528,
+      "Arizona": 0.7042964738103389,
+      "California": 0.7969611874435863,
+      "Utah": 0.7176596886741814
+    },
+    "C_noncritical_density": {
+      "Nevada": 0.7261132496910939,
+      "Arizona": 0.7328754422001597,
+      "California": 0.8472266542670716,
+      "Utah": 0.7454225562116061
+    },
+    "D_critical_plus_effort": {
+      "Nevada": 0.7966477758768177,
+      "Arizona": 0.7990271596485222,
+      "California": 0.8307743972672265,
+      "Utah": 0.7891692014075268
+    }
+  }
+}
