@@ -1,0 +1,18 @@
+{
+  "rule_domains_meeting_adds_information": {
+    "Nevada": true,
+    "Arizona": true,
+    "California": true,
+    "Utah": true,
+    "British_Columbia": true
+  },
+  "n_domains": 5,
+  "max_abs_auc_difference_by_domain": {
+    "Nevada": 0.38486420017108636,
+    "Arizona": 0.5874058541595344,
+    "California": 0.6801269135037062,
+    "Utah": 0.7338522096976203,
+    "British_Columbia": 0.39660332682589516
+  },
+  "verdict": "context-removal adds information"
+}

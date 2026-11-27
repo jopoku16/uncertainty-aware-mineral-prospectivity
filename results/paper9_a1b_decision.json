@@ -1,0 +1,55 @@
+{
+  "rule1_artifact_domains": {
+    "Nevada": false,
+    "Arizona": false,
+    "California": false,
+    "Utah": true,
+    "British_Columbia": false
+  },
+  "rule1_n": 1,
+  "rule2_evidence_domains": {
+    "Nevada": true,
+    "Arizona": false,
+    "California": false,
+    "Utah": false,
+    "British_Columbia": true
+  },
+  "rule2_n": 2,
+  "rule2_with_M2_null_domains": {
+    "Nevada": true,
+    "Arizona": false,
+    "California": true,
+    "Utah": false,
+    "British_Columbia": false
+  },
+  "rule2_with_M2_n": 2,
+  "verdict_artifact": "artifact not confirmed by the pre-specified rule",
+  "verdict_evidence": "not demonstrated",
+  "evidence_range_km_halfway_to_chance": {
+    "Nevada": {
+      "T1": 25,
+      "T2": 25,
+      "R": 5
+    },
+    "Arizona": {
+      "T1": 75,
+      "T2": null,
+      "R": 5
+    },
+    "California": {
+      "T1": 25,
+      "T2": 75,
+      "R": 5
+    },
+    "Utah": {
+      "T1": 50,
+      "T2": 50,
+      "R": 5
+    },
+    "British_Columbia": {
+      "T1": null,
+      "T2": null,
+      "R": 50
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "n": 556,
+ "pos": 263,
+ "auc_r0": 0.8762506650748128,
+ "5": {
+  "label_centred_auc": 0.8275866543817075,
+  "symmetric_auc": 0.8744338753422702,
+  "label_centred_baseline_auc": 0.7858264446722641,
+  "symmetric_baseline_auc": 0.8368393049481566,
+  "share_records_removed_label_centred": 0.5373271889400921
+ },
+ "10": {
+  "label_centred_auc": 0.7271311592416201,
+  "symmetric_auc": 0.8648048897597944,
+  "label_centred_baseline_auc": 0.6523443076084559,
+  "symmetric_baseline_auc": 0.8356324374829676,
+  "share_records_removed_label_centred": 0.7494930875576037
+ },
+ "25": {
+  "label_centred_auc": 0.35378086920411633,
+  "symmetric_auc": 0.8101584500188167,
+  "label_centred_baseline_auc": 0.3419976900816258,
+  "symmetric_baseline_auc": 0.79481955384835,
+  "share_records_removed_label_centred": 0.9288479262672811
+ },
+ "50": {
+  "label_centred_auc": 0.20688044225852917,
+  "symmetric_auc": 0.7387715905994109,
+  "label_centred_baseline_auc": 0.21721018959498567,
+  "symmetric_baseline_auc": 0.7828027874745325,
+  "share_records_removed_label_centred": 0.9747465437788019
+ }
+}

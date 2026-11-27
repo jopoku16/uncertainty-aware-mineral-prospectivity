@@ -6,3 +6,4 @@ data/processed/*
 !data/processed/western_us_gold_transfer_grid_full_geology_fault_gravity.csv
 *.log
 *.zip
+!data/processed/boundary_rings.json

@@ -1,0 +1,283 @@
+{
+ "states": {
+  "5.0": {
+   "Nevada": {
+    "n": 725,
+    "pos": 224,
+    "share_pos_with_context": 0.65625,
+    "share_other_with_context": 0.21357285429141717,
+    "auc_indicator": 0.7213385728542914,
+    "auc_distance": 0.7790935985172512
+   },
+   "Arizona": {
+    "n": 529,
+    "pos": 88,
+    "share_pos_with_context": 0.6590909090909091,
+    "share_other_with_context": 0.21315192743764172,
+    "auc_indicator": 0.7229694908266336,
+    "auc_distance": 0.817060915275201
+   },
+   "California": {
+    "n": 486,
+    "pos": 133,
+    "share_pos_with_context": 0.6691729323308271,
+    "share_other_with_context": 0.28328611898017,
+    "auc_indicator": 0.6929434066753285,
+    "auc_distance": 0.7764808622121877
+   },
+   "Utah": {
+    "n": 441,
+    "pos": 27,
+    "share_pos_with_context": 0.7407407407407407,
+    "share_other_with_context": 0.35990338164251207,
+    "auc_indicator": 0.6904186795491143,
+    "auc_distance": 0.7673107890499195
+   }
+  },
+  "7.5": {
+   "Nevada": {
+    "n": 725,
+    "pos": 351,
+    "share_pos_with_context": 0.7464387464387464,
+    "share_other_with_context": 0.3181818181818182,
+    "auc_indicator": 0.7141284641284641,
+    "auc_distance": 0.7766541737129973
+   },
+   "Arizona": {
+    "n": 529,
+    "pos": 152,
+    "share_pos_with_context": 0.7894736842105263,
+    "share_other_with_context": 0.3395225464190981,
+    "auc_indicator": 0.7249755688957141,
+    "auc_distance": 0.7971782074549769
+   },
+   "California": {
+    "n": 486,
+    "pos": 179,
+    "share_pos_with_context": 0.7932960893854749,
+    "share_other_with_context": 0.3941368078175896,
+    "auc_indicator": 0.6995796407839426,
+    "auc_distance": 0.76017687842338
+   },
+   "Utah": {
+    "n": 441,
+    "pos": 50,
+    "share_pos_with_context": 0.92,
+    "share_other_with_context": 0.4782608695652174,
+    "auc_indicator": 0.7208695652173913,
+    "auc_distance": 0.7366751918158567
+   }
+  },
+  "10.0": {
+   "Nevada": {
+    "n": 725,
+    "pos": 456,
+    "share_pos_with_context": 0.8245614035087719,
+    "share_other_with_context": 0.4200743494423792,
+    "auc_indicator": 0.7022435270331964,
+    "auc_distance": 0.7622203743559642
+   },
+   "Arizona": {
+    "n": 529,
+    "pos": 190,
+    "share_pos_with_context": 0.9052631578947369,
+    "share_other_with_context": 0.43952802359882004,
+    "auc_indicator": 0.7328675671479584,
+    "auc_distance": 0.7896910417637013
+   },
+   "California": {
+    "n": 486,
+    "pos": 216,
+    "share_pos_with_context": 0.8842592592592593,
+    "share_other_with_context": 0.5074074074074074,
+    "auc_indicator": 0.6884259259259259,
+    "auc_distance": 0.7369427297668039
+   },
+   "Utah": {
+    "n": 441,
+    "pos": 75,
+    "share_pos_with_context": 0.9333333333333333,
+    "share_other_with_context": 0.5765027322404371,
+    "auc_indicator": 0.678415300546448,
+    "auc_distance": 0.7106921675774135
+   }
+  },
+  "15.0": {
+   "Nevada": {
+    "n": 725,
+    "pos": 593,
+    "share_pos_with_context": 0.9139966273187183,
+    "share_other_with_context": 0.5,
+    "auc_indicator": 0.7069983136593592,
+    "auc_distance": 0.7715966579794573
+   },
+   "Arizona": {
+    "n": 529,
+    "pos": 265,
+    "share_pos_with_context": 0.9509433962264151,
+    "share_other_with_context": 0.553030303030303,
+    "auc_indicator": 0.6989565465980561,
+    "auc_distance": 0.7794025157232705
+   },
+   "California": {
+    "n": 486,
+    "pos": 296,
+    "share_pos_with_context": 0.9391891891891891,
+    "share_other_with_context": 0.6,
+    "auc_indicator": 0.6695945945945946,
+    "auc_distance": 0.7484174964438123
+   },
+   "Utah": {
+    "n": 441,
+    "pos": 120,
+    "share_pos_with_context": 0.9666666666666667,
+    "share_other_with_context": 0.7445482866043613,
+    "auc_indicator": 0.6110591900311526,
+    "auc_distance": 0.7092419522326064
+   }
+  }
+ },
+ "bc_20km": {
+  "n": 556,
+  "pos": 263,
+  "share_pos_with_context": 0.8973384030418251,
+  "share_other_with_context": 0.4061433447098976,
+  "auc_indicator": 0.7455975291659638,
+  "auc_distance": 0.8385912093331084
+ },
+ "bc_dropped_positive_cells": [
+  {
+   "lat": 48.5,
+   "lon": -124.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 12.677193906486767
+  },
+  {
+   "lat": 49.5,
+   "lon": -124.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 11.866637046093723
+  },
+  {
+   "lat": 49.5,
+   "lon": -124.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 1.816554720416658
+  },
+  {
+   "lat": 50.0,
+   "lon": -128.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 33.717597926993406
+  },
+  {
+   "lat": 50.0,
+   "lon": -127.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 11.005223552034554
+  },
+  {
+   "lat": 50.0,
+   "lon": -125.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 14.545088637337834
+  },
+  {
+   "lat": 50.5,
+   "lon": -126.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 5.373677919927037
+  },
+  {
+   "lat": 50.5,
+   "lon": -125.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 4.688537622839609
+  },
+  {
+   "lat": 51.0,
+   "lon": -128.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 21.121705970019338
+  },
+  {
+   "lat": 52.0,
+   "lon": -131.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 7.905173725130519
+  },
+  {
+   "lat": 52.5,
+   "lon": -118.0,
+   "inside": "Alberta",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 51.872863555325445
+  },
+  {
+   "lat": 53.0,
+   "lon": -132.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 9.856987411935114
+  },
+  {
+   "lat": 53.0,
+   "lon": -131.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 12.712573232890726
+  },
+  {
+   "lat": 53.5,
+   "lon": -130.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 4.589792569969087
+  },
+  {
+   "lat": 54.0,
+   "lon": -131.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 36.754331953157866
+  },
+  {
+   "lat": 54.5,
+   "lon": -131.0,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 13.659515112767725
+  },
+  {
+   "lat": 54.5,
+   "lon": -130.5,
+   "inside": "none (water)",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 13.483480237373607
+  },
+  {
+   "lat": 56.5,
+   "lon": -131.5,
+   "inside": "Alaska",
+   "on_lat60": false,
+   "km_to_nearest_nongold": 10.113674279294637
+  }
+ ],
+ "bc_dropped_summary": {
+  "Alaska": 1,
+  "Alberta": 1,
+  "none (water)": 16
+ },
+ "bc_grid_cells": 1300,
+ "bc_positive_total": 281
+}

@@ -1,0 +1,66 @@
+{
+  "domains": {
+    "Nevada": {
+      "x0_vs_build_max_abs_diff": 0.0,
+      "permutation_auc_mean": 0.5013001675220987,
+      "permutation_auc_sd": 0.02104882176575499,
+      "R_r0_vs_A1_seed_mean_diff": 0.0,
+      "R_r0_ok": true,
+      "M_r0_auc": 0.5048231208096957,
+      "M_r0_ok": true,
+      "permutation_ok": true,
+      "R_vs_A1_max_diff_r_gt0": 0.14615412033076702
+    },
+    "Arizona": {
+      "x0_vs_build_max_abs_diff": 0.0,
+      "permutation_auc_mean": 0.4976054861348853,
+      "permutation_auc_sd": 0.033168981343975106,
+      "R_r0_vs_A1_seed_mean_diff": 0.0,
+      "R_r0_ok": true,
+      "M_r0_auc": 0.5008293269230769,
+      "M_r0_ok": true,
+      "permutation_ok": true,
+      "R_vs_A1_max_diff_r_gt0": 0.14477062649777472
+    },
+    "California": {
+      "x0_vs_build_max_abs_diff": 0.0,
+      "permutation_auc_mean": 0.4993811371158177,
+      "permutation_auc_sd": 0.026963921964542087,
+      "R_r0_vs_A1_seed_mean_diff": 0.0,
+      "R_r0_ok": true,
+      "M_r0_auc": 0.4988447210589554,
+      "M_r0_ok": true,
+      "permutation_ok": true,
+      "R_vs_A1_max_diff_r_gt0": 0.041629817379491396
+    },
+    "Utah": {
+      "x0_vs_build_max_abs_diff": 0.0,
+      "permutation_auc_mean": 0.5043169618894257,
+      "permutation_auc_sd": 0.061163733322940096,
+      "R_r0_vs_A1_seed_mean_diff": 0.0,
+      "R_r0_ok": true,
+      "M_r0_auc": 0.4984649248731936,
+      "M_r0_ok": true,
+      "permutation_ok": true,
+      "R_vs_A1_max_diff_r_gt0": 0.09339774557165859
+    },
+    "British_Columbia": {
+      "x0_vs_feature_map_max_abs_diff": 0.0,
+      "permutation_auc_mean": 0.4962952304785586,
+      "permutation_auc_sd": 0.0189426948400395,
+      "bc_a1_path_auc": {
+        "0": 0.958451346131683,
+        "25": 0.7389702415668141,
+        "50": 0.6170413391120315
+      },
+      "R_r0_vs_A1_seed_mean_diff": 0.0,
+      "R_r0_ok": true,
+      "M_r0_auc": 0.49967875088003555,
+      "M_r0_ok": true,
+      "permutation_ok": true,
+      "R_vs_A1_max_diff_r_gt0": 0.00024446547623624415,
+      "bc_a1_path_ok": true
+    }
+  },
+  "all_ok": true
+}

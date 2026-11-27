@@ -2,6 +2,28 @@
 
 This repository reproduces public-data experiments for a study of gold prospectivity mapping in the western United States. It is a research prototype and field-priority aid, not a drilling recommendation system or a statement that gold is present.
 
+## Correction to earlier releases
+
+Releases up to v1.2.1 presented a label-centred context-removal audit: the BC MINFILE spatial-buffer audit, the evidence-range curve and the "target-conditioned evidence-range certificate" (range roughly 27 km). That operation hides records only around gold-labelled cells, which is not a neutral removal, so its curve does not measure how far the evidence reaches. That reading is withdrawn. How much of the decline is artificial is not established. Statements below that rest on it are superseded. The earlier files remain for the record.
+
+## Revised analysis
+
+The scripts in the table below reproduce the revised study and resolve paths from the repository root. Add the raw files listed in `data/SOURCES.md` first. Each analysis script's result files in `results/` share its prefix.
+
+| Script | What it computes |
+|---|---|
+| `paper9_a1_exclusion_vs_context_removal.py` | Label-centred context removal against dead zones (original setting) |
+| `paper9_a1b_matched_removal_control.py` | Random-centred removal control and truncation (original setting) |
+| `paper9_a4a8_enrichment_blocks.py` | Block intervals and enrichment; input to later scripts |
+| `paper9_a11_refit_truncation.py` | Truncation with refitting |
+| `paper9_a14_mask_scaling_joint.py` | Coverage mask, training-only scaling, refit-aware intervals |
+| `paper9_a15_geology_model.py` | Geology and geophysics model against the distance baseline |
+| `paper9_a16_primary_setting_reruns.py` | Dead zones, training-positive null, effort, stability, robustness |
+| `paper9_a17_bc_labelcentred_primary.py` | Label-centred removal against truncation, British Columbia |
+| `paper9_a18_border_draws_labelscale.py` | Number of draws, border row, co-location, label radius |
+| `paper9_boundaries.py` | Official boundary masks from Natural Earth |
+| `paper9_figures.py` | The three figures, drawn from the data and result files; takes an output folder |
+
 ## What is included
 
 - Geographic holdout experiments across Nevada, Arizona, California, and Utah.
