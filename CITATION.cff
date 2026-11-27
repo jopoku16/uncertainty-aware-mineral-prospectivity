@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or its derived outputs, please cite the manuscript and the original USGS sources."
-title: "Scale-Aware Uncertainty-Aware Machine Learning for Gold Prospectivity Mapping: Evidence-Range Audits for Exploration Targeting"
+title: "What does a held-out AUC show? A proximity baseline audit of gold prospectivity models across states and catalogs"
 authors:
   - family-names: Opoku
     given-names: Jeffery

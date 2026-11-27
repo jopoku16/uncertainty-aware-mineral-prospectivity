@@ -41,10 +41,10 @@
     }
   ],
   "files": {
-    "all_cells": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_exploration_decision_engine_all_cells.csv",
-    "diversified_75": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_diversified_75_target_portfolio.csv",
-    "greenfield_50": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_greenfield_50_blind_targets.csv",
-    "brownfield_50": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_brownfield_50_extension_targets.csv",
-    "drill_ready_50": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_drill_ready_50_review_targets.csv"
+    "all_cells": "results/paper9_exploration_decision_engine_all_cells.csv",
+    "diversified_75": "results/paper9_diversified_75_target_portfolio.csv",
+    "greenfield_50": "results/paper9_greenfield_50_blind_targets.csv",
+    "brownfield_50": "results/paper9_brownfield_50_extension_targets.csv",
+    "drill_ready_50": "results/paper9_drill_ready_50_review_targets.csv"
   }
 }

@@ -14,7 +14,7 @@
       "uranium": 196,
       "manganese": 229
     },
-    "output_csv": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\nevada_gold_pu_grid_with_real_layers.csv"
+    "output_csv": "data/processed/nevada_gold_pu_grid_with_real_layers.csv"
   },
   "features_used": [
     "nearest_FE_ICP40",

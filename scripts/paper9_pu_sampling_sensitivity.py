@@ -9,7 +9,7 @@ from paper9_exact_gis_baseline_benchmark import (
     STATES, auc, feature_matrix, predict, read_csv, top_metrics, train_logistic,
 )
 
-PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
+PROJECT = Path(__file__).resolve().parents[1]
 GRID = PROJECT / "data" / "processed" / "western_us_gold_transfer_grid_full_geology_fault_gravity.csv"
 OUT = PROJECT / "results" / "paper9_pu_sampling_sensitivity.csv"
 

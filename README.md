@@ -41,7 +41,7 @@ The scripts in the table below reproduce the revised study and resolve paths fro
 
 ## Reproduction
 
-Each script resolves its inputs from a `PROJECT` constant declared near the top of the file. Set it to the path of your local checkout before running anything below; the committed value points at the machine the analysis was run on.
+Scripts resolve paths from the repository root.
 
 1. Create an environment with `python -m pip install -r requirements.txt`.
 2. Download the public source files listed in `data/SOURCES.md` into `data/raw/`.

@@ -20,7 +20,7 @@ from reportlab.lib.colors import HexColor
 from reportlab.pdfgen import canvas
 
 
-PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
+PROJECT = Path(__file__).resolve().parents[1]
 RAW = PROJECT / "data" / "raw"
 RESULTS = PROJECT / "results"
 FIGURES = PROJECT / "figures"

@@ -78,11 +78,11 @@
     }
   ],
   "files": {
-    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\paper9_independent_province_wus_alaska_northern_rockies_grid.csv",
-    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_independent_province_transfer_summary.csv",
-    "alaska_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_alaska_new_province_targets.csv",
-    "northern_rockies_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_northern_rockies_new_province_targets.csv",
-    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_independent_province_transfer.pdf"
+    "grid": "data/processed/paper9_independent_province_wus_alaska_northern_rockies_grid.csv",
+    "summary": "results/paper9_independent_province_transfer_summary.csv",
+    "alaska_targets": "results/paper9_alaska_new_province_targets.csv",
+    "northern_rockies_targets": "results/paper9_northern_rockies_new_province_targets.csv",
+    "figure": "figures/paper9_independent_province_transfer.pdf"
   },
   "full_geophysics_next_step": {
     "magnetic_grid_source": "USGS Magnetic anomaly maps and data for North America: https://mrdata.usgs.gov/magnetic/",

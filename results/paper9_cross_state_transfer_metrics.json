@@ -56,9 +56,9 @@
     }
   ],
   "files": {
-    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid.csv",
-    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_cross_state_transfer_summary.csv",
-    "new_region_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_cross_state_new_region_target_portfolio.csv",
-    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_cross_state_transfer_benchmark.pdf"
+    "grid": "data/processed/western_us_gold_transfer_grid.csv",
+    "summary": "results/paper9_cross_state_transfer_summary.csv",
+    "new_region_targets": "results/paper9_cross_state_new_region_target_portfolio.csv",
+    "figure": "figures/paper9_cross_state_transfer_benchmark.pdf"
   }
 }

@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 
-PROJECT = Path(r"C:\Users\19565\Desktop\Statistical Paper 9\mineral_prospectivity_mapping")
+PROJECT = Path(__file__).resolve().parents[1]
 DATA = PROJECT / "data" / "processed" / "nevada_gold_pu_grid_nonleaky_real_layers.csv"
 RESULTS = PROJECT / "results"
 FIGURES = PROJECT / "figures"

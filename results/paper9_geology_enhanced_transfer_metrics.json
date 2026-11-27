@@ -142,9 +142,9 @@
     }
   ],
   "files": {
-    "enhanced_grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid_geology_enhanced.csv",
-    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_geology_enhanced_transfer_summary.csv",
-    "targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_geology_enhanced_new_region_targets.csv",
-    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_geology_enhanced_transfer_benchmark.pdf"
+    "enhanced_grid": "data/processed/western_us_gold_transfer_grid_geology_enhanced.csv",
+    "summary": "results/paper9_geology_enhanced_transfer_summary.csv",
+    "targets": "results/paper9_geology_enhanced_new_region_targets.csv",
+    "figure": "figures/paper9_geology_enhanced_transfer_benchmark.pdf"
   }
 }

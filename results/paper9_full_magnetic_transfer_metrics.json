@@ -104,8 +104,8 @@
     }
   ],
   "files": {
-    "grid": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\data\\processed\\western_us_gold_transfer_grid_geology_magnetic.csv",
-    "summary": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_full_magnetic_transfer_summary.csv",
-    "figure": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\figures\\paper9_full_magnetic_transfer_benchmark.pdf"
+    "grid": "data/processed/western_us_gold_transfer_grid_geology_magnetic.csv",
+    "summary": "results/paper9_full_magnetic_transfer_summary.csv",
+    "figure": "figures/paper9_full_magnetic_transfer_benchmark.pdf"
   }
 }

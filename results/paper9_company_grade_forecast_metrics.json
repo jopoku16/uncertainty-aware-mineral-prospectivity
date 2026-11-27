@@ -82,8 +82,8 @@
     "sample_next": 0.7045454545454546
   },
   "files": {
-    "forecast": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_company_grade_gold_forecast.csv",
-    "top100_targets": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_top100_field_targets.csv",
-    "comparison": "C:\\Users\\19565\\Desktop\\Statistical Paper 9\\mineral_prospectivity_mapping\\results\\paper9_company_model_comparison.csv"
+    "forecast": "results/paper9_company_grade_gold_forecast.csv",
+    "top100_targets": "results/paper9_top100_field_targets.csv",
+    "comparison": "results/paper9_company_model_comparison.csv"
   }
 }
